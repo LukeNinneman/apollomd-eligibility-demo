@@ -1,0 +1,1379 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "11112222333344445555666677",
+    "outboundTraceId": "01KPH2DNMWQ0YSQ5DQ30AEJ4B3"
+  },
+  "controlNumber": "611807786",
+  "reassociationKey": "611807786",
+  "tradingPartnerServiceId": "040",
+  "provider": {
+    "providerName": "NEW YORK MEDICAL PROVIDER",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "CGMBCBSCA123",
+    "firstName": "JANE",
+    "lastName": "DOE",
+    "middleName": "E",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "groupNumber": "Z444555666",
+    "planNumber": "040",
+    "groupDescription": "ONLY PLAN IN STATE",
+    "planDescription": "ONLY PLAN IN STATE"
+  },
+  "dependents": [
+    {
+      "firstName": "JOHN",
+      "lastName": "DOE",
+      "gender": "M",
+      "entityType": "Person",
+      "dateOfBirth": "19750101",
+      "groupNumber": "Z444555666",
+      "planNumber": "040",
+      "groupDescription": "ONLY PLAN IN STATE",
+      "planDescription": "ONLY PLAN IN STATE",
+      "relationToSubscriber": "Spouse",
+      "relationToSubscriberCode": "01",
+      "insuredIndicator": "N",
+      "maintenanceTypeCode": "001",
+      "maintenanceReasonCode": "25"
+    }
+  ],
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "ANTHEM BLUE CROSS",
+    "payorIdentification": "040"
+  },
+  "planInformation": {
+    "planNumber": "040",
+    "planDescription": "ONLY PLAN IN STATE",
+    "groupNumber": "Z444555666",
+    "groupDescription": "ONLY PLAN IN STATE"
+  },
+  "planDateInformation": {
+    "benefit": "20240101-20241231",
+    "planBegin": "20230101",
+    "benefitBegin": "20240101"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "INCENTIVE",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "BZ",
+        "MH",
+        "UC",
+        "33",
+        "47",
+        "48",
+        "50",
+        "98"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "98"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "51",
+        "52",
+        "86",
+        "88"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "PR",
+      "insuranceType": "Preferred Provider Organization (PPO)",
+      "planCoverage": "INCENTIVE",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Party Performing Verification",
+        "entityType": "Non-Person Entity",
+        "entityName": "Anthem Blue Cross and Blue Shield Ohio",
+        "entityIdentification": "PI",
+        "entityIdentificationValue": "47171"
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Party Performing Verification",
+          "entityType": "Non-Person Entity",
+          "entityName": "Anthem Blue Cross and Blue Shield Ohio",
+          "entityIdentification": "PI",
+          "entityIdentificationValue": "47171"
+        },
+        {
+          "entityIdentifier": "Party Performing Verification",
+          "entityType": "Non-Person Entity",
+          "entityName": "Anthem Blue Cross Blue Shield Ohio",
+          "entityIdentification": "PI",
+          "entityIdentificationValue": "00834"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BZ",
+        "50"
+      ],
+      "serviceTypes": [
+        "Physician Visit - Office: Well",
+        "Hospital - Outpatient"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "serviceTypeCodes": [
+        "BZ"
+      ],
+      "serviceTypes": [
+        "Physician Visit - Office: Well"
+      ],
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      }
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "BZ",
+        "MH",
+        "UC",
+        "33",
+        "47",
+        "48",
+        "50",
+        "98"
+      ],
+      "serviceTypes": [
+        "Physician Visit - Office: Well",
+        "Mental Health",
+        "Urgent Care",
+        "Chiropractic",
+        "Hospital",
+        "Hospital - Inpatient",
+        "Hospital - Outpatient",
+        "Professional (Physician) Visit - Office"
+      ],
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      }
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "SPECIALIST"
+        },
+        {
+          "description": "EPO NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "45",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "SPECIALIST"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "19",
+        "industry": "Off Campus - Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "19",
+          "industry": "Off Campus - Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "PAR NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "PAR NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "19",
+        "industry": "Off Campus - Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "19",
+          "industry": "Off Campus - Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "PAR NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "51",
+        "52",
+        "86",
+        "88"
+      ],
+      "serviceTypes": [
+        "Medical Care",
+        "Hospital - Emergency Accident",
+        "Hospital - Emergency Medical",
+        "Emergency Services",
+        "Pharmacy"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      }
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "10000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EXCLUDES DEDUCTIBLE"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "9500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EXCLUDES DEDUCTIBLE"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "5500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "5000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EXCLUDES DEDUCTIBLE"
+        },
+        {
+          "description": "EPO NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "3000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "2500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EXCLUDES DEDUCTIBLE"
+        },
+        {
+          "description": "EPO NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "5500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EXCLUDES DEDUCTIBLE"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "5000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EXCLUDES DEDUCTIBLE"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "COMBINED EPO/PAR"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "COMBINED EPO/PAR"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "47"
+      ],
+      "serviceTypes": [
+        "Hospital"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "19",
+        "industry": "Off Campus - Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "19",
+          "industry": "Off Campus - Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "47"
+      ],
+      "serviceTypes": [
+        "Hospital"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "47"
+      ],
+      "serviceTypes": [
+        "Hospital"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Utilization Management Organization",
+        "entityType": "Non-Person Entity",
+        "entityName": "UTILIZATION MANAGEMENT",
+        "contactInformation": {
+          "contacts": [
+            {
+              "communicationMode": "Telephone",
+              "communicationNumber": "8002227777"
+            }
+          ]
+        }
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Utilization Management Organization",
+          "entityType": "Non-Person Entity",
+          "entityName": "UTILIZATION MANAGEMENT",
+          "contactInformation": {
+            "contacts": [
+              {
+                "communicationMode": "Telephone",
+                "communicationNumber": "8002227777"
+              }
+            ]
+          }
+        }
+      ],
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "21",
+        "industry": "Inpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "21",
+          "industry": "Inpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "47"
+      ],
+      "serviceTypes": [
+        "Hospital"
+      ],
+      "timeQualifierCode": "36",
+      "timeQualifier": "Admission",
+      "benefitAmount": "1000",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "PAR NETWORK"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "21",
+        "industry": "Inpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "21",
+          "industry": "Inpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Utilization Management Organization",
+        "entityType": "Non-Person Entity",
+        "entityName": "UTILIZATION MANAGEMENT",
+        "contactInformation": {
+          "contacts": [
+            {
+              "communicationMode": "Telephone",
+              "communicationNumber": "8002227777"
+            }
+          ]
+        }
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Utilization Management Organization",
+          "entityType": "Non-Person Entity",
+          "entityName": "UTILIZATION MANAGEMENT",
+          "contactInformation": {
+            "contacts": [
+              {
+                "communicationMode": "Telephone",
+                "communicationNumber": "8002227777"
+              }
+            ]
+          }
+        }
+      ],
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "timeQualifierCode": "36",
+      "timeQualifier": "Admission",
+      "benefitAmount": "1000",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51",
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident",
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "200",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      }
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51",
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident",
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "200",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51",
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident",
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "200",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "FACILITY BENEFIT"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "200",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "FACILITY BENEFIT"
+        },
+        {
+          "description": "EPO NETWORK"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "FACILITY BENEFIT"
+        },
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EPO NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "PAR NETWORK"
+        }
+      ]
+    },
+    {
+      "code": "P",
+      "name": "Benefit Disclaimer",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "additionalInformation": [
+        {
+          "description": "UNLESS OTHERWISE REQUIRED BY STATE LAW, THIS NOTICE IS NOT A GUARANTEE OF PAYMENT. BENEFITS ARE SUBJECT TO ALL CONTRACT LIMITS AND THE MEMBER'S STATUS ON THE DATE OF SERVICE. ACCUMULATED AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE AS ADDITIONAL CLAIMS ARE PROCESSED."
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260418*1952*^*00501*611807786*0*T*`~GS*HB*STEDI*117151744*20260418*195227*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*11112222333344445555666677*20260325*0901~HL*1**20*1~NM1*PR*2*ANTHEM BLUE CROSS*****PI*040~HL*2*1*21*1~NM1*1P*2*NEW YORK MEDICAL PROVIDER*****XX*1999999984~HL*3*2*22*1~NM1*IL*1*DOE*JANE*E***MI*CGMBCBSCA123~REF*6P*Z444555666*ONLY PLAN IN STATE~REF*18*040*ONLY PLAN IN STATE~DTP*346*D8*20230101~HL*4*3*23*0~NM1*03*1*DOE*JOHN~REF*6P*Z444555666*ONLY PLAN IN STATE~REF*18*040*ONLY PLAN IN STATE~DMG*D8*19750101*M~INS*N*01*001*25~EB*1*FAM*30*PR*INCENTIVE*******W~LS*2120~NM1*VER*2*Anthem Blue Cross and Blue Shield Ohio*****PI*47171~NM1*VER*2*Anthem Blue Cross Blue Shield Ohio*****PI*00834~LE*2120~EB*A*IND*BZ^50*****0****Y~DTP*348*D8*20240101~EB*I**BZ*********N~DTP*348*D8*20240101~EB*1**BZ^MH^UC^33^47^48^50^98*********Y~DTP*348*D8*20240101~EB*B*IND*98***27*30*****Y~DTP*348*D8*20240101~MSG*SPECIALIST~MSG*EPO NETWORK~EB*B*IND*98***27*45*****Y~DTP*348*D8*20240101~MSG*SPECIALIST~MSG*PAR NETWORK~EB*I**98*********N~DTP*348*D8*20240101~MSG*SPECIALIST~EB*1**98*********Y~DTP*348*D8*20240101~MSG*SPECIALIST~EB*B*IND*UC***27*20*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~III*ZZ*11~EB*B*IND*UC***27*20*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~III*ZZ*19~EB*B*IND*UC***27*20*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~III*ZZ*22~EB*B*IND*UC***27*30*****Y~DTP*348*D8*20240101~MSG*PAR NETWORK~III*ZZ*11~EB*B*IND*UC***27*30*****Y~DTP*348*D8*20240101~MSG*PAR NETWORK~III*ZZ*19~EB*B*IND*UC***27*30*****Y~DTP*348*D8*20240101~MSG*PAR NETWORK~III*ZZ*22~EB*1**1^51^52^86^88*********W~DTP*348*D8*20240101~EB*G*FAM*30***23*10000*****Y~DTP*348*D8*20240101~MSG*EXCLUDES DEDUCTIBLE~MSG*PAR NETWORK~EB*G*FAM*30***29*9500*****Y~MSG*EXCLUDES DEDUCTIBLE~MSG*PAR NETWORK~EB*G*FAM*30***23*5500*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~EB*G*FAM*30***29*5000*****Y~MSG*EXCLUDES DEDUCTIBLE~MSG*EPO NETWORK~EB*G*IND*30***23*3000*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~EB*G*IND*30***29*2500*****Y~MSG*EXCLUDES DEDUCTIBLE~MSG*EPO NETWORK~EB*G*IND*30***23*5500*****Y~DTP*348*D8*20240101~MSG*EXCLUDES DEDUCTIBLE~MSG*PAR NETWORK~EB*G*IND*30***29*5000*****Y~MSG*EXCLUDES DEDUCTIBLE~MSG*PAR NETWORK~EB*B*IND*33***27*30*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~MSG*PAR NETWORK~EB*F**33***23***VS*30**Y~DTP*348*D8*20240101~MSG*COMBINED EPO/PAR~MSG*PAR NETWORK~EB*F**33***29***VS*30**Y~MSG*COMBINED EPO/PAR~MSG*PAR NETWORK~EB*A*IND*47*****0****Y~DTP*348*D8*20240101~III*ZZ*19~EB*A*IND*47*****0****Y~DTP*348*D8*20240101~III*ZZ*22~EB*A*IND*47*****0***U*Y~DTP*348*D8*20240101~MSG*EPO NETWORK~MSG*PAR NETWORK~III*ZZ*21~LS*2120~NM1*X3*2*UTILIZATION MANAGEMENT~PER*IC**TE*8002227777~LE*2120~EB*B*IND*47***36*1000****U*Y~DTP*348*D8*20240101~MSG*PAR NETWORK~III*ZZ*21~EB*A*IND*48*****0***U*Y~DTP*348*D8*20240101~MSG*EPO NETWORK~MSG*PAR NETWORK~LS*2120~NM1*X3*2*UTILIZATION MANAGEMENT~PER*IC**TE*8002227777~LE*2120~EB*B*IND*48***36*1000****U*Y~DTP*348*D8*20240101~MSG*PAR NETWORK~EB*B*IND*51^52***27*200*****N~DTP*348*D8*20240101~EB*B*IND*51^52***27*200*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~MSG*PAR NETWORK~EB*C*IND*51^52***23*0*****Y~DTP*292*RD8*20240101-20241231~MSG*PAR NETWORK~EB*A*IND*86*****0****N~DTP*348*D8*20240101~EB*A*IND*86*****0****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~MSG*PAR NETWORK~EB*B*IND*86***27*200*****N~DTP*348*D8*20240101~MSG*FACILITY BENEFIT~EB*B*IND*86***27*200*****Y~DTP*348*D8*20240101~MSG*FACILITY BENEFIT~MSG*EPO NETWORK~MSG*PAR NETWORK~EB*C*IND*86***23*0*****Y~DTP*292*RD8*20240101-20241231~MSG*FACILITY BENEFIT~MSG*PAR NETWORK~EB*B*IND*98***27*20*****Y~DTP*348*D8*20240101~MSG*EPO NETWORK~EB*B*IND*98***27*30*****Y~DTP*348*D8*20240101~MSG*PAR NETWORK~EB*P***********W~MSG*UNLESS OTHERWISE REQUIRED BY STATE LAW, THIS NOTICE IS NOT A GUARANTEE OF PAYMENT. BENEFITS ARE SUBJECT TO ALL CONTRACT LIMITS AND THE MEMBER'S STATUS ON THE DATE OF SERVICE. ACCUMULATED AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE AS ADDITIONAL CLAIMS ARE PROCESSED.~SE*171*0001~GE*1*1~IEA*1*611807786~",
+  "eligibilitySearchId": "019da226-d69c-7333-b0a0-f11debee5c15",
+  "id": "ec_019da226-d69b-7cd1-bb87-e9f088ccc53c"
+}

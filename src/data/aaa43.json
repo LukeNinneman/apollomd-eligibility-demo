@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "11112222333344445555666677",
+    "outboundTraceId": "01KPH3017H6ACS5TK4HN3X1S61"
+  },
+  "controlNumber": "679614802",
+  "reassociationKey": "679614802",
+  "tradingPartnerServiceId": "87726",
+  "provider": {
+    "providerName": "MEDICAL PROVIDER",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984",
+    "aaaErrors": [
+      {
+        "field": "AAA",
+        "code": "43",
+        "description": "Invalid/Missing Provider Identification",
+        "followupAction": "Please Correct and Resubmit",
+        "location": "Loop 2100B",
+        "possibleResolutions": "The problem is either:\n• The `provider.npi` isn't registered correctly with the payer.\n• The payer requires an agreement to begin processing eligibility checks for this provider.\n\nCheck the [Payer Network](https://www.stedi.com/healthcare/network) to determine whether this payer requires transaction enrollment for eligibility checks.\n• If yes, you must submit a [transaction enrollment request](https://www.stedi.com/docs/healthcare/transaction-enrollment) for the provider.\n• If not, the payer may still require other [credentialing or enrollment processes](https://www.stedi.com/docs/healthcare/credentialing-and-enrollment)."
+      }
+    ]
+  },
+  "subscriber": {
+    "memberId": "UHCAAA43",
+    "firstName": "JANE",
+    "lastName": "DOE",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "dateOfBirth": "19700101"
+  },
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "UNITEDHEALTHCARE",
+    "payorIdentification": "87726"
+  },
+  "errors": [
+    {
+      "field": "AAA",
+      "code": "43",
+      "description": "Invalid/Missing Provider Identification",
+      "followupAction": "Please Correct and Resubmit",
+      "location": "Loop 2100B",
+      "possibleResolutions": "The problem is either:\n• The `provider.npi` isn't registered correctly with the payer.\n• The payer requires an agreement to begin processing eligibility checks for this provider.\n\nCheck the [Payer Network](https://www.stedi.com/healthcare/network) to determine whether this payer requires transaction enrollment for eligibility checks.\n• If yes, you must submit a [transaction enrollment request](https://www.stedi.com/docs/healthcare/transaction-enrollment) for the provider.\n• If not, the payer may still require other [credentialing or enrollment processes](https://www.stedi.com/docs/healthcare/credentialing-and-enrollment)."
+    }
+  ],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260418*2002*^*00501*679614802*0*T*`~GS*HB*STEDI*117151744*20260418*200229*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*11112222333344445555666677*20260325*0901~HL*1**20*1~NM1*PR*2*UNITEDHEALTHCARE*****PI*87726~HL*2*1*21*1~NM1*1P*2*MEDICAL PROVIDER*****XX*1999999984~AAA*N**43*C~HL*3*2*22*0~NM1*IL*1*DOE*JANE****MI*UHCAAA43~DMG*D8*19700101~SE*11*0001~GE*1*1~IEA*1*679614802~",
+  "eligibilitySearchId": "019da230-04f0-7c61-9a45-f90380d5f926",
+  "id": "ec_019da230-04f0-7c61-9a45-f8fef1491da1"
+}

@@ -1,0 +1,5469 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "1",
+    "outboundTraceId": "01KPH2HPDDGZ6M2A2PB8K25W3M"
+  },
+  "controlNumber": "904676334",
+  "reassociationKey": "904676334",
+  "tradingPartnerServiceId": "10134",
+  "provider": {
+    "providerName": "ONE",
+    "entityIdentifier": "Provider",
+    "entityType": "Person",
+    "npi": "1999999984",
+    "providerCode": "PE",
+    "referenceIdentification": "PXC"
+  },
+  "subscriber": {
+    "memberId": "88877788",
+    "firstName": "ELEPHANT",
+    "lastName": "DENT",
+    "gender": "M",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "dateOfBirth": "19840229",
+    "groupNumber": "7771117",
+    "address": {
+      "address1": "654 SAFARI STREET",
+      "city": "TUSKTOWN",
+      "state": "CA",
+      "postalCode": "11111"
+    }
+  },
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "10134",
+    "payorIdentification": "101256"
+  },
+  "planInformation": {
+    "groupNumber": "7771117",
+    "groupDescription": "GROUP 12345"
+  },
+  "planDateInformation": {
+    "planBegin": "20240101",
+    "planEnd": "20241231",
+    "policyEffective": "20220301"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "GROUP 12345",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "968.5"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "225",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "150",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "968.5"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "225",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "planCoverage": "MET",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "150",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "timeQualifierCode": "32",
+      "timeQualifier": "Lifetime",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "V22"
+      ],
+      "serviceTypes": [
+        "Basic"
+      ],
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "additionalInformation": [
+        {
+          "description": "WAITING PERIOD APPLIES"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1351"
+      },
+      "additionalInformation": [
+        {
+          "description": "SECOND MOLAR - PERMANENT MOLARS ONLY, EXCLUDING WISDOM TEETH"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1351"
+      },
+      "additionalInformation": [
+        {
+          "description": "FIRST MOLAR - PERMANENT MOLARS ONLY, EXCLUDING WISDOM TEETH"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "additionalInformation": [
+        {
+          "description": "PRIOR EXTRACTIONS ARE NOT COVERED"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "additionalInformation": [
+        {
+          "description": "MULTI-VISIT PROCEDURES ARE PAID ON SEAT DATE"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2393"
+      },
+      "additionalInformation": [
+        {
+          "description": "COMPOSITES ARE NOT DOWNGRADED"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      },
+      "additionalInformation": [
+        {
+          "description": "PORCELAIN IS NOT DOWNGRADED ON BICUSPIDS"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      },
+      "additionalInformation": [
+        {
+          "description": "PORCELAIN IS DOWNGRADED ON MOLARS"
+        }
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "planCoverage": "GROUP 12345",
+      "authOrCertIndicator": "N",
+      "additionalInformation": [
+        {
+          "description": "NO FILING LIMIT"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "23"
+      ],
+      "serviceTypes": [
+        "Diagnostic Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "THE MAXIMUMS AND DEDUCTIBLES FOR THESE SERVICES MAY BE COMBINED WITH OTHER TYPES OF PROCEDURES, SUCH AS TMJ OR PERIO."
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "23"
+      ],
+      "serviceTypes": [
+        "Diagnostic Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "25"
+      ],
+      "serviceTypes": [
+        "Restorative"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "25"
+      ],
+      "serviceTypes": [
+        "Restorative"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "25"
+      ],
+      "serviceTypes": [
+        "Restorative"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "26"
+      ],
+      "serviceTypes": [
+        "Endodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "26"
+      ],
+      "serviceTypes": [
+        "Endodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "26"
+      ],
+      "serviceTypes": [
+        "Endodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "39"
+      ],
+      "serviceTypes": [
+        "Prosthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "39"
+      ],
+      "serviceTypes": [
+        "Prosthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "39"
+      ],
+      "serviceTypes": [
+        "Prosthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "40"
+      ],
+      "serviceTypes": [
+        "Oral Surgery"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "40"
+      ],
+      "serviceTypes": [
+        "Oral Surgery"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "40"
+      ],
+      "serviceTypes": [
+        "Oral Surgery"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "38"
+      ],
+      "serviceTypes": [
+        "Orthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "1",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "41"
+      ],
+      "serviceTypes": [
+        "Routine (Preventive) Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "41"
+      ],
+      "serviceTypes": [
+        "Routine (Preventive) Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0150"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0150"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0210"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0210"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "14",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0270"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S8",
+      "quantityQualifier": "Age, Low Value",
+      "benefitQuantity": "15",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0270"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0270"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0431"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "16",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1208"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "12"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1208"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "17",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1351"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1351"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "14",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1510"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1510"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1510"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2140"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2140"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2140"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2391"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2391"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2391"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2630"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2630"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2630"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2643"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2643"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2643"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2910"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "12"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2910"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2910"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2954"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2954"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2954"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2980"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "12"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2980"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2980"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D3310"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "24"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D3310"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D3310"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4260"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4260"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4260"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4341"
+      },
+      "benefitsDateInformation": {
+        "service": "20240501"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "24"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4341"
+      },
+      "benefitsDateInformation": {
+        "service": "20240501"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4341"
+      },
+      "benefitsDateInformation": {
+        "service": "20240501"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4381"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4381"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4381"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4910"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "4",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4910"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4910"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5110"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5110"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5110"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5670"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5670"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5670"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5751"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5751"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5751"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6010"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6010"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6010"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6013"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6013"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6013"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6210"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6210"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6210"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7140"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7140"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7140"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7240"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7240"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7240"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7880"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D8070"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9110"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9110"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9222"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9222"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9222"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9944"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9972"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1110"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1110"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6197"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6197"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6197"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6107"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6107"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6107"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0372"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0372"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6106"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6106"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6106"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "14",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0373"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S8",
+      "quantityQualifier": "Age, Low Value",
+      "benefitQuantity": "15",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0373"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0373"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "23"
+      ],
+      "serviceTypes": [
+        "Diagnostic Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "THE MAXIMUMS AND DEDUCTIBLES FOR THESE SERVICES MAY BE COMBINED WITH OTHER TYPES OF PROCEDURES, SUCH AS TMJ OR PERIO."
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "23"
+      ],
+      "serviceTypes": [
+        "Diagnostic Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "25"
+      ],
+      "serviceTypes": [
+        "Restorative"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "25"
+      ],
+      "serviceTypes": [
+        "Restorative"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "25"
+      ],
+      "serviceTypes": [
+        "Restorative"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "26"
+      ],
+      "serviceTypes": [
+        "Endodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "26"
+      ],
+      "serviceTypes": [
+        "Endodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "26"
+      ],
+      "serviceTypes": [
+        "Endodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "24"
+      ],
+      "serviceTypes": [
+        "Periodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "39"
+      ],
+      "serviceTypes": [
+        "Prosthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "39"
+      ],
+      "serviceTypes": [
+        "Prosthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "39"
+      ],
+      "serviceTypes": [
+        "Prosthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "40"
+      ],
+      "serviceTypes": [
+        "Oral Surgery"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "40"
+      ],
+      "serviceTypes": [
+        "Oral Surgery"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "40"
+      ],
+      "serviceTypes": [
+        "Oral Surgery"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "38"
+      ],
+      "serviceTypes": [
+        "Orthodontics"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "1",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "41"
+      ],
+      "serviceTypes": [
+        "Routine (Preventive) Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "41"
+      ],
+      "serviceTypes": [
+        "Routine (Preventive) Dental"
+      ],
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0150"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0150"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0210"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0210"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "14",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0270"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S8",
+      "quantityQualifier": "Age, Low Value",
+      "benefitQuantity": "15",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0270"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0270"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0431"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "16",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1208"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "12"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1208"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "17",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1351"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1351"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "14",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1510"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1510"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1510"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2140"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2140"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2140"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2391"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2391"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2391"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2630"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2630"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2630"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2643"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2643"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2643"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2750"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2910"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "12"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2910"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2910"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2954"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2954"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2954"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2980"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "12"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2980"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D2980"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D3310"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "24"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D3310"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D3310"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4260"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4260"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4260"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4341"
+      },
+      "benefitsDateInformation": {
+        "service": "20240501"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "24"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4341"
+      },
+      "benefitsDateInformation": {
+        "service": "20240501"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4341"
+      },
+      "benefitsDateInformation": {
+        "service": "20240501"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4381"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4381"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4381"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4910"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "4",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4910"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D4910"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5110"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5110"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5110"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5670"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5670"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5670"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5751"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5751"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D5751"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6010"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6010"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6010"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6013"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6013"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6013"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6210"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6210"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6210"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7140"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7140"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7140"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7240"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7240"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7240"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D7880"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D8070"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9110"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9110"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9222"
+      }
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9222"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9222"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9944"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D9972"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1110"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D1110"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6197"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6197"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6197"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6107"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6107"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6107"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0372"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "36"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0372"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6106"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "34",
+          "timePeriodQualifier": "Month",
+          "numOfPeriods": "60"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6106"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D6106"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S7",
+      "quantityQualifier": "Age, High Value",
+      "benefitQuantity": "14",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0373"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "2",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "benefitPercent": "0",
+      "quantityQualifierCode": "S8",
+      "quantityQualifier": "Age, Low Value",
+      "benefitQuantity": "15",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0373"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      },
+      "benefitsServiceDelivery": [
+        {
+          "quantityQualifierCode": "VS",
+          "quantityQualifier": "Visits",
+          "quantity": "1",
+          "timePeriodQualifierCode": "23",
+          "timePeriodQualifier": "Calendar Year",
+          "numOfPeriods": "1"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "insuranceTypeCode": "GP",
+      "insuranceType": "Group Policy",
+      "timeQualifierCode": "22",
+      "timeQualifier": "Service Year",
+      "benefitAmount": "1250",
+      "authOrCertIndicator": "U",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "compositeMedicalProcedureIdentifier": {
+        "productOrServiceIDQualifierCode": "AD",
+        "productOrServiceIDQualifier": "American Dental Association Codes",
+        "procedureCode": "D0373"
+      },
+      "benefitsDateInformation": {
+        "service": "20240430"
+      }
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260418*1954*^*00501*904676334*0*T*`~GS*HB*STEDI*117151744*20260418*195439*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*1*20260325*0901~HL*1**20*1~NM1*PR*2*10134*****PI*101256~HL*2*1*21*1~NM1*1P*1*ONE*****XX*1999999984~PRV*PE*PXC*207Q00000X~HL*3*2*22*0~NM1*IL*1*DENT*ELEPHANT****MI*88877788~REF*6P*7771117~REF*6P*7771117*GROUP 12345~N3*654 SAFARI STREET~N4*TUSKTOWN*CA*11111~DMG*D8*19840229*M~DTP*346*D8*20240101~DTP*347*D8*20241231~DTP*539*D8*20220301~EB*F*IND*24***29*968.5~EB*C*FAM*24**MET*32*225~EB*C*FAM*24**MET*22*100~EB*C*IND*24**MET*32*100~EB*C*IND*24**MET*22*50~EB*C*FAM*24***32*0~EB*C*FAM*24***22*150~EB*C*IND*24***32*0~EB*C*IND*24***22*50~EB*F*IND*V22***29*968.5~EB*C*FAM*V22**MET*32*225~EB*C*FAM*V22**MET*22*100~EB*C*IND*V22**MET*32*100~EB*C*IND*V22**MET*22*50~EB*C*FAM*V22***32*0~EB*C*FAM*V22***22*150~EB*C*IND*V22***32*0~EB*C*IND*V22***22*50~EB*F~MSG*WAITING PERIOD APPLIES~EB*F************AD`D1351~MSG*SECOND MOLAR - PERMANENT MOLARS ONLY, EXCLUDING WISDOM TEETH~EB*F************AD`D1351~MSG*FIRST MOLAR - PERMANENT MOLARS ONLY, EXCLUDING WISDOM TEETH~EB*F~MSG*PRIOR EXTRACTIONS ARE NOT COVERED~EB*F~MSG*MULTI-VISIT PROCEDURES ARE PAID ON SEAT DATE~EB*F************AD`D2393~MSG*COMPOSITES ARE NOT DOWNGRADED~EB*F************AD`D2750~MSG*PORCELAIN IS NOT DOWNGRADED ON BICUSPIDS~EB*F************AD`D2750~MSG*PORCELAIN IS DOWNGRADED ON MOLARS~EB*1*FAM*30*GP*GROUP 12345******N~MSG*NO FILING LIMIT~EB*F*IND*23*GP**22*1250****U*N~MSG*THE MAXIMUMS AND DEDUCTIBLES FOR THESE SERVICES MAY BE COMBINED WITH OTHER TYPES OF PROCEDURES, SUCH AS TMJ OR PERIO.~EB*A**23*GP****0***U*N~EB*F*IND*25*GP**22*1250****U*N~EB*C*IND*25*GP**22*50****U*N~EB*A**25*GP****.2***U*N~EB*F*IND*26*GP**22*1250****U*N~EB*C*IND*26*GP**22*50****U*N~EB*A**26*GP****.5***U*N~EB*F*IND*24*GP**22*1250****U*N~EB*C*IND*24*GP**22*50****U*N~EB*A**24*GP****.5***U*N~EB*F*IND*39*GP**22*1250****U*N~EB*C*IND*39*GP**22*50****U*N~EB*A**39*GP****.5***U*N~EB*F*IND*40*GP**22*1250****U*N~EB*C*IND*40*GP**22*50****U*N~EB*A**40*GP****.5***U*N~EB*A**38*GP****1***U*N~EB*F*IND*41*GP**22*1250****U*N~EB*A**41*GP****0***U*N~EB*A***GP****0***U*N*AD`D0150~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*N*AD`D0150~DTP*472*D8*20240430~EB*A***GP****0***U*N*AD`D0210~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*N*AD`D0210~EB*A***GP****0*S7*14*U*N*AD`D0270~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*A***GP****0*S8*15*U*N*AD`D0270~HSD*VS*1***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*N*AD`D0270~DTP*472*D8*20240430~EB*I**********U*N*AD`D0431~EB*A***GP****0*S7*16*U*N*AD`D1208~HSD*VS*1***34*12~EB*F*IND**GP**22*1250****U*N*AD`D1208~EB*A***GP****0*S7*17*U*N*AD`D1351~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*N*AD`D1351~EB*A***GP****.2*S7*14*U*N*AD`D1510~EB*F*IND**GP**22*1250****U*N*AD`D1510~EB*C*IND**GP**22*50****U*N*AD`D1510~EB*A***GP****.2***U*N*AD`D2140~EB*F*IND**GP**22*1250****U*N*AD`D2140~EB*C*IND**GP**22*50****U*N*AD`D2140~EB*A***GP****.2***U*N*AD`D2391~EB*F*IND**GP**22*1250****U*N*AD`D2391~EB*C*IND**GP**22*50****U*N*AD`D2391~EB*A***GP****.5***U*N*AD`D2630~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D2630~EB*C*IND**GP**22*50****U*N*AD`D2630~EB*A***GP****.5***U*N*AD`D2643~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D2643~EB*C*IND**GP**22*50****U*N*AD`D2643~EB*A***GP****.5***U*N*AD`D2750~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D2750~EB*C*IND**GP**22*50****U*N*AD`D2750~EB*A***GP****.5***U*N*AD`D2910~HSD*VS*1***34*12~EB*F*IND**GP**22*1250****U*N*AD`D2910~EB*C*IND**GP**22*50****U*N*AD`D2910~EB*A***GP****.5***U*N*AD`D2954~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D2954~EB*C*IND**GP**22*50****U*N*AD`D2954~EB*A***GP****.5***U*N*AD`D2980~HSD*VS*1***34*12~EB*F*IND**GP**22*1250****U*N*AD`D2980~EB*C*IND**GP**22*50****U*N*AD`D2980~EB*A***GP****.5***U*N*AD`D3310~HSD*VS*1***34*24~EB*F*IND**GP**22*1250****U*N*AD`D3310~EB*C*IND**GP**22*50****U*N*AD`D3310~EB*A***GP****.5***U*N*AD`D4260~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*N*AD`D4260~EB*C*IND**GP**22*50****U*N*AD`D4260~EB*A***GP****.5***U*N*AD`D4341~HSD*VS*1***34*24~DTP*472*D8*20240501~EB*F*IND**GP**22*1250****U*N*AD`D4341~DTP*472*D8*20240501~EB*C*IND**GP**22*50****U*N*AD`D4341~DTP*472*D8*20240501~EB*A***GP****.5***U*N*AD`D4381~EB*F*IND**GP**22*1250****U*N*AD`D4381~EB*C*IND**GP**22*50****U*N*AD`D4381~EB*A***GP****.5***U*N*AD`D4910~HSD*VS*4***23*1~EB*F*IND**GP**22*1250****U*N*AD`D4910~EB*C*IND**GP**22*50****U*N*AD`D4910~EB*A***GP****.5***U*N*AD`D5110~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D5110~EB*C*IND**GP**22*50****U*N*AD`D5110~EB*A***GP****.5***U*N*AD`D5670~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*N*AD`D5670~EB*C*IND**GP**22*50****U*N*AD`D5670~EB*A***GP****.5***U*N*AD`D5751~EB*F*IND**GP**22*1250****U*N*AD`D5751~EB*C*IND**GP**22*50****U*N*AD`D5751~EB*A***GP****.5***U*N*AD`D6010~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D6010~EB*C*IND**GP**22*50****U*N*AD`D6010~EB*A***GP****.5***U*N*AD`D6013~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D6013~EB*C*IND**GP**22*50****U*N*AD`D6013~EB*A***GP****.5***U*N*AD`D6210~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D6210~EB*C*IND**GP**22*50****U*N*AD`D6210~EB*A***GP****.5***U*N*AD`D7140~EB*F*IND**GP**22*1250****U*N*AD`D7140~EB*C*IND**GP**22*50****U*N*AD`D7140~EB*A***GP****.5***U*N*AD`D7240~EB*F*IND**GP**22*1250****U*N*AD`D7240~EB*C*IND**GP**22*50****U*N*AD`D7240~EB*I**********U*N*AD`D7880~EB*I**********U*N*AD`D8070~EB*A***GP****0***U*N*AD`D9110~EB*F*IND**GP**22*1250****U*N*AD`D9110~EB*A***GP****.2***U*N*AD`D9222~EB*F*IND**GP**22*1250****U*N*AD`D9222~EB*C*IND**GP**22*50****U*N*AD`D9222~EB*I**********U*N*AD`D9944~EB*I**********U*N*AD`D9972~EB*A***GP****0***U*N*AD`D1110~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*N*AD`D1110~DTP*472*D8*20240430~EB*A***GP****.5***U*N*AD`D6197~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D6197~EB*C*IND**GP**22*50****U*N*AD`D6197~EB*A***GP****.5***U*N*AD`D6107~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D6107~EB*C*IND**GP**22*50****U*N*AD`D6107~EB*A***GP****0***U*N*AD`D0372~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*N*AD`D0372~EB*A***GP****.5***U*N*AD`D6106~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*N*AD`D6106~EB*C*IND**GP**22*50****U*N*AD`D6106~EB*A***GP****0*S7*14*U*N*AD`D0373~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*A***GP****0*S8*15*U*N*AD`D0373~HSD*VS*1***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*N*AD`D0373~DTP*472*D8*20240430~EB*F*IND*23*GP**22*1250****U*Y~MSG*THE MAXIMUMS AND DEDUCTIBLES FOR THESE SERVICES MAY BE COMBINED WITH OTHER TYPES OF PROCEDURES, SUCH AS TMJ OR PERIO.~EB*A**23*GP****0***U*Y~EB*F*IND*25*GP**22*1250****U*Y~EB*C*IND*25*GP**22*50****U*Y~EB*A**25*GP****.2***U*Y~EB*F*IND*26*GP**22*1250****U*Y~EB*C*IND*26*GP**22*50****U*Y~EB*A**26*GP****.5***U*Y~EB*F*IND*24*GP**22*1250****U*Y~EB*C*IND*24*GP**22*50****U*Y~EB*A**24*GP****.5***U*Y~EB*F*IND*39*GP**22*1250****U*Y~EB*C*IND*39*GP**22*50****U*Y~EB*A**39*GP****.5***U*Y~EB*F*IND*40*GP**22*1250****U*Y~EB*C*IND*40*GP**22*50****U*Y~EB*A**40*GP****.5***U*Y~EB*A**38*GP****1***U*Y~EB*F*IND*41*GP**22*1250****U*Y~EB*A**41*GP****0***U*Y~EB*A***GP****0***U*Y*AD`D0150~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*Y*AD`D0150~DTP*472*D8*20240430~EB*A***GP****0***U*Y*AD`D0210~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*Y*AD`D0210~EB*A***GP****0*S7*14*U*Y*AD`D0270~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*A***GP****0*S8*15*U*Y*AD`D0270~HSD*VS*1***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*Y*AD`D0270~DTP*472*D8*20240430~EB*I**********U*Y*AD`D0431~EB*A***GP****0*S7*16*U*Y*AD`D1208~HSD*VS*1***34*12~EB*F*IND**GP**22*1250****U*Y*AD`D1208~EB*A***GP****0*S7*17*U*Y*AD`D1351~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*Y*AD`D1351~EB*A***GP****.2*S7*14*U*Y*AD`D1510~EB*F*IND**GP**22*1250****U*Y*AD`D1510~EB*C*IND**GP**22*50****U*Y*AD`D1510~EB*A***GP****.2***U*Y*AD`D2140~EB*F*IND**GP**22*1250****U*Y*AD`D2140~EB*C*IND**GP**22*50****U*Y*AD`D2140~EB*A***GP****.2***U*Y*AD`D2391~EB*F*IND**GP**22*1250****U*Y*AD`D2391~EB*C*IND**GP**22*50****U*Y*AD`D2391~EB*A***GP****.5***U*Y*AD`D2630~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D2630~EB*C*IND**GP**22*50****U*Y*AD`D2630~EB*A***GP****.5***U*Y*AD`D2643~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D2643~EB*C*IND**GP**22*50****U*Y*AD`D2643~EB*A***GP****.5***U*Y*AD`D2750~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D2750~EB*C*IND**GP**22*50****U*Y*AD`D2750~EB*A***GP****.5***U*Y*AD`D2910~HSD*VS*1***34*12~EB*F*IND**GP**22*1250****U*Y*AD`D2910~EB*C*IND**GP**22*50****U*Y*AD`D2910~EB*A***GP****.5***U*Y*AD`D2954~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D2954~EB*C*IND**GP**22*50****U*Y*AD`D2954~EB*A***GP****.5***U*Y*AD`D2980~HSD*VS*1***34*12~EB*F*IND**GP**22*1250****U*Y*AD`D2980~EB*C*IND**GP**22*50****U*Y*AD`D2980~EB*A***GP****.5***U*Y*AD`D3310~HSD*VS*1***34*24~EB*F*IND**GP**22*1250****U*Y*AD`D3310~EB*C*IND**GP**22*50****U*Y*AD`D3310~EB*A***GP****.5***U*Y*AD`D4260~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*Y*AD`D4260~EB*C*IND**GP**22*50****U*Y*AD`D4260~EB*A***GP****.5***U*Y*AD`D4341~HSD*VS*1***34*24~DTP*472*D8*20240501~EB*F*IND**GP**22*1250****U*Y*AD`D4341~DTP*472*D8*20240501~EB*C*IND**GP**22*50****U*Y*AD`D4341~DTP*472*D8*20240501~EB*A***GP****.5***U*Y*AD`D4381~EB*F*IND**GP**22*1250****U*Y*AD`D4381~EB*C*IND**GP**22*50****U*Y*AD`D4381~EB*A***GP****.5***U*Y*AD`D4910~HSD*VS*4***23*1~EB*F*IND**GP**22*1250****U*Y*AD`D4910~EB*C*IND**GP**22*50****U*Y*AD`D4910~EB*A***GP****.5***U*Y*AD`D5110~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D5110~EB*C*IND**GP**22*50****U*Y*AD`D5110~EB*A***GP****.5***U*Y*AD`D5670~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*Y*AD`D5670~EB*C*IND**GP**22*50****U*Y*AD`D5670~EB*A***GP****.5***U*Y*AD`D5751~EB*F*IND**GP**22*1250****U*Y*AD`D5751~EB*C*IND**GP**22*50****U*Y*AD`D5751~EB*A***GP****.5***U*Y*AD`D6010~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D6010~EB*C*IND**GP**22*50****U*Y*AD`D6010~EB*A***GP****.5***U*Y*AD`D6013~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D6013~EB*C*IND**GP**22*50****U*Y*AD`D6013~EB*A***GP****.5***U*Y*AD`D6210~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D6210~EB*C*IND**GP**22*50****U*Y*AD`D6210~EB*A***GP****.5***U*Y*AD`D7140~EB*F*IND**GP**22*1250****U*Y*AD`D7140~EB*C*IND**GP**22*50****U*Y*AD`D7140~EB*A***GP****.5***U*Y*AD`D7240~EB*F*IND**GP**22*1250****U*Y*AD`D7240~EB*C*IND**GP**22*50****U*Y*AD`D7240~EB*I**********U*Y*AD`D7880~EB*I**********U*Y*AD`D8070~EB*A***GP****0***U*Y*AD`D9110~EB*F*IND**GP**22*1250****U*Y*AD`D9110~EB*A***GP****.2***U*Y*AD`D9222~EB*F*IND**GP**22*1250****U*Y*AD`D9222~EB*C*IND**GP**22*50****U*Y*AD`D9222~EB*I**********U*Y*AD`D9944~EB*I**********U*Y*AD`D9972~EB*A***GP****0***U*Y*AD`D1110~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*Y*AD`D1110~DTP*472*D8*20240430~EB*A***GP****.5***U*Y*AD`D6197~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D6197~EB*C*IND**GP**22*50****U*Y*AD`D6197~EB*A***GP****.5***U*Y*AD`D6107~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D6107~EB*C*IND**GP**22*50****U*Y*AD`D6107~EB*A***GP****0***U*Y*AD`D0372~HSD*VS*1***34*36~EB*F*IND**GP**22*1250****U*Y*AD`D0372~EB*A***GP****.5***U*Y*AD`D6106~HSD*VS*1***34*60~EB*F*IND**GP**22*1250****U*Y*AD`D6106~EB*C*IND**GP**22*50****U*Y*AD`D6106~EB*A***GP****0*S7*14*U*Y*AD`D0373~HSD*VS*2***23*1~DTP*472*D8*20240430~EB*A***GP****0*S8*15*U*Y*AD`D0373~HSD*VS*1***23*1~DTP*472*D8*20240430~EB*F*IND**GP**22*1250****U*Y*AD`D0373~DTP*472*D8*20240430~SE*384*0001~GE*1*1~IEA*1*904676334~",
+  "eligibilitySearchId": "019da228-d9ac-76d3-9a39-a69318ae7973",
+  "id": "ec_019da228-d9ac-76d3-9a39-a685a306e8e7"
+}

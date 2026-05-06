@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f5f7f7;
+  --color-cream-raised: #ffffff;
+  --color-cream-dim: #e8f0ef;
+  --color-ink: #1a2e2b;
+  --color-ink-muted: #3a5250;
+  --color-ink-soft: #5a7570;
+  --color-rule: #c0d4d1;
+  --color-rule-soft: #d8e6e4;
+
+  --color-pine: #1B9AAA;
+  --color-pine-deep: #157a88;
+  --color-pine-tint: #d8f0f3;
+
+  --color-rust: #6BBF4E;
+  --color-rust-tint: #e2f5d8;
+  --color-ochre: #2E4057;
+
+  --font-display: var(--font-display), ui-serif, Georgia, serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background: var(--color-pine);
+  color: var(--color-cream);
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--color-rule);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-radius: 10px;
+}
+.scroll-thin::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-soft);
+  background-clip: padding-box;
+}
+
+.json-key { color: var(--color-pine-deep); font-weight: 600; }
+.json-string { color: #7a4b1c; }
+.json-number { color: #8c3a6c; }
+.json-bool { color: var(--color-rust); }
+.json-null { color: var(--color-ink-soft); font-style: italic; }
+.json-punct { color: var(--color-ink-muted); }
+
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.anim-fade-up { animation: fadeUp 320ms ease-out both; }
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.anim-pulse-dot { animation: pulseDot 1.4s ease-in-out infinite; }

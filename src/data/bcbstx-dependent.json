@@ -1,0 +1,2411 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "11112222333344445555666677",
+    "outboundTraceId": "01KPH2DPCMYG850813JX43HJN6"
+  },
+  "controlNumber": "355834077",
+  "reassociationKey": "355834077",
+  "tradingPartnerServiceId": "G84980",
+  "provider": {
+    "providerName": "DOUGH",
+    "providerFirstName": "JOHN",
+    "entityIdentifier": "Provider",
+    "entityType": "Person",
+    "npi": "1999999984",
+    "address": {
+      "address1": "202 Main St",
+      "city": "AUSTIN",
+      "state": "TX",
+      "postalCode": "733010001"
+    }
+  },
+  "subscriber": {
+    "memberId": "A2CBCBSTX123",
+    "firstName": "JOHN",
+    "lastName": "DOE",
+    "middleName": "D",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "groupNumber": "999888",
+    "groupDescription": "GROUP ISD"
+  },
+  "dependents": [
+    {
+      "firstName": "JANE",
+      "lastName": "DOE",
+      "gender": "F",
+      "entityType": "Person",
+      "dateOfBirth": "20100101",
+      "groupNumber": "999888",
+      "groupDescription": "GROUP ISD",
+      "relationToSubscriber": "Child",
+      "relationToSubscriberCode": "19",
+      "insuredIndicator": "N",
+      "address": {
+        "address1": "101 Main St",
+        "city": "AUSTIN",
+        "state": "TX",
+        "postalCode": "733010001"
+      }
+    }
+  ],
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "G84980",
+    "payorIdentification": "G84980"
+  },
+  "planInformation": {
+    "groupNumber": "999888",
+    "groupDescription": "GROUP ISD"
+  },
+  "planDateInformation": {
+    "planBegin": "20230101",
+    "benefitBegin": "20240101"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "PREFERRED PROVIDER OPTION MEDICAL",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "88",
+        "MH",
+        "AL"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "PR",
+      "insuranceType": "Preferred Provider Organization (PPO)",
+      "planCoverage": "PREFERRED PROVIDER OPTION MEDICAL",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Party Performing Verification",
+        "entityType": "Non-Person Entity",
+        "entityName": "Blue Cross and Blue Shield of Illinois",
+        "entityIdentification": "PI",
+        "entityIdentificationValue": "G00621"
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Party Performing Verification",
+          "entityType": "Non-Person Entity",
+          "entityName": "Blue Cross and Blue Shield of Illinois",
+          "entityIdentification": "PI",
+          "entityIdentificationValue": "G00621"
+        },
+        {
+          "entityIdentifier": "Party Performing Verification",
+          "entityType": "Non-Person Entity",
+          "entityName": "Blue Cross and Blue Shield of Illinois",
+          "entityIdentification": "PI",
+          "entityIdentificationValue": "G00621"
+        }
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "88",
+        "MH",
+        "AL"
+      ],
+      "serviceTypes": [
+        "Medical Care",
+        "Pharmacy",
+        "Mental Health",
+        "Vision (Optometry)"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "D",
+      "name": "Benefit Description",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "additionalInformation": [
+        {
+          "description": "PHYSICIAN BENEFIT"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "16000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -"
+        },
+        {
+          "description": "PROFESSIONAL"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "7500",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -"
+        },
+        {
+          "description": "PROFESSIONAL"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        },
+        {
+          "description": "EMERGENCY SERVICES PAID AT 100%"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        },
+        {
+          "description": "SPECIALIST - 100% COVERAGE OF THE ALLOWED AMOUNT."
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL"
+        },
+        {
+          "description": "EMERGENCY SERVICES PAID AT 100%"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL"
+        },
+        {
+          "description": "SPECIALIST - 100% COVERAGE OF THE ALLOWED AMOUNT."
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "DY",
+      "quantityQualifier": "Days",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0.2",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefitBegin": "20240101"
+      },
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "DY",
+      "quantityQualifier": "Days",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "OFFICE VISIT - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "10",
+        "industry": "Telehealth Provided in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "10",
+          "industry": "Telehealth Provided in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "OFFICE VISIT - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "10",
+        "industry": "Telehealth Provided in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "10",
+          "industry": "Telehealth Provided in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "OFFICE VISIT - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "OFFICE VISIT - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "OFFICE VISIT - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "02",
+        "industry": "Telehealth Provided Other than in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "02",
+          "industry": "Telehealth Provided Other than in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "OFFICE VISIT - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "02",
+        "industry": "Telehealth Provided Other than in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "02",
+          "industry": "Telehealth Provided Other than in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BZ"
+      ],
+      "serviceTypes": [
+        "Physician Visit - Office: Well"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "PHYSICAL HISTORY - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "10",
+        "industry": "Telehealth Provided in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "10",
+          "industry": "Telehealth Provided in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BZ"
+      ],
+      "serviceTypes": [
+        "Physician Visit - Office: Well"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "PHYSICAL HISTORY - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BZ"
+      ],
+      "serviceTypes": [
+        "Physician Visit - Office: Well"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "PHYSICAL HISTORY - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "02",
+        "industry": "Telehealth Provided Other than in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "02",
+          "industry": "Telehealth Provided Other than in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "ROUTINE VISION EXAM - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "10",
+        "industry": "Telehealth Provided in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "10",
+          "industry": "Telehealth Provided in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "ROUTINE VISION EXAM - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "10",
+        "industry": "Telehealth Provided in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "10",
+          "industry": "Telehealth Provided in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "ROUTINE VISION EXAM - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "ROUTINE VISION EXAM - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "ROUTINE VISION EXAM - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "ROUTINE VISION EXAM - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "02",
+        "industry": "Telehealth Provided Other than in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "02",
+          "industry": "Telehealth Provided Other than in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "timeQualifierCode": "7",
+      "timeQualifier": "Day",
+      "benefitAmount": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "ROUTINE VISION EXAM - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "02",
+        "industry": "Telehealth Provided Other than in Patient's Home"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "02",
+          "industry": "Telehealth Provided Other than in Patient's Home"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "10000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -"
+        },
+        {
+          "description": "PROFESSIONAL"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "5000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -"
+        },
+        {
+          "description": "PROFESSIONAL"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "51"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Accident"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY ACCIDENT CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "52"
+      ],
+      "serviceTypes": [
+        "Hospital - Emergency Medical"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY MEDICAL CARE - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "quantityQualifierCode": "DY",
+      "quantityQualifier": "Days",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "4000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "12000",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "quantityQualifierCode": "DY",
+      "quantityQualifier": "Days",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "MUSCLE MANIPULATION - PROFESSIONAL"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "P",
+      "name": "Benefit Disclaimer",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "additionalInformation": [
+        {
+          "description": "UNLESS OTHERWISE REQUIRED BY LAW, THIS NOTICE IS NOT A GUARANTEE OF PAYMENT. BENEFITS ARE SUBJECT TO ALL CONTRACT LIMITS AND THE MEMBER'S STATUS ON THE DATE OF SERVICE. ACCUMULATED AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE AS ADDITIONAL CLAIMS ARE PROCESSED."
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260418*1952*^*00501*355834077*0*T*`~GS*HB*STEDI*117151744*20260418*195228*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*11112222333344445555666677*20260325*0901~HL*1**20*1~NM1*PR*2*G84980*****PI*G84980~HL*2*1*21*1~NM1*1P*1*DOUGH*JOHN****XX*1999999984~N3*202 Main St~N4*AUSTIN*TX*733010001~HL*3*2*22*1~NM1*IL*1*DOE*JOHN*D***MI*A2CBCBSTX123~REF*6P*999888*GROUP ISD~DTP*346*D8*20230101~HL*4*3*23*0~NM1*03*1*DOE*JANE~REF*6P*999888*GROUP ISD~N3*101 Main St~N4*AUSTIN*TX*733010001~DMG*D8*20100101*F~INS*N*19~EB*1**30*PR*PREFERRED PROVIDER OPTION MEDICAL*******W~LS*2120~NM1*VER*2*Blue Cross and Blue Shield of Illinois*****PI*G00621~NM1*VER*2*Blue Cross and Blue Shield of Illinois*****PI*G00621~LE*2120~EB*1**1^88^MH^AL*********W~EB*D**30*********W~MSG*PHYSICIAN BENEFIT~EB*A*IND*51***27**.2***N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*22~EB*C*IND*51***23*4000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*22~EB*C*FAM*51***23*12000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*22~EB*G*FAM*30***23*16000****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -~MSG*PROFESSIONAL~EB*G*IND*30***23*7500****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -~MSG*PROFESSIONAL~EB*A*IND*51***27**.2***N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*23~EB*C*IND*51***23*4000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*23~EB*C*FAM*51***23*12000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*23~EB*A*IND*51***27**0***N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~MSG*EMERGENCY SERVICES PAID AT 100%~III*ZZ*11~EB*A*IND*51***27**0***N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~MSG*SPECIALIST - 100% COVERAGE OF THE ALLOWED AMOUNT.~III*ZZ*11~EB*B*IND*51***7*25****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*11~EB*A*IND*UC***27**0***N*Y~MSG*EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL~MSG*EMERGENCY SERVICES PAID AT 100%~III*ZZ*11~EB*A*IND*UC***27**0***N*Y~MSG*EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL~MSG*SPECIALIST - 100% COVERAGE OF THE ALLOWED AMOUNT.~III*ZZ*11~EB*B*IND*UC***7*25****N*Y~MSG*EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL~III*ZZ*11~EB*A*IND*52***27**.2***N*Y~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*22~EB*C*IND*52***23*4000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*22~EB*C*FAM*52***23*12000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*22~EB*A*IND*52***27**.2***N*Y~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*23~EB*C*IND*52***23*4000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*23~EB*C*FAM*52***23*12000****N*Y~DTP*348*D8*20240101~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*23~EB*A*IND*33***27**.2***N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*22~EB*C*IND*33***23*4000****N*Y~DTP*348*D8*20240101~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*22~EB*C*FAM*33***23*12000****N*Y~DTP*348*D8*20240101~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*22~EB*F*IND*33***23***DY*100*N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*22~EB*A*IND*33***27**.2***N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*11~EB*C*IND*33***23*4000****N*Y~DTP*348*D8*20240101~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*11~EB*C*FAM*33***23*12000****N*Y~DTP*348*D8*20240101~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*11~EB*F*IND*33***23***DY*100*N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*11~EB*A*IND*98***27**0***N*Y~MSG*OFFICE VISIT - PROFESSIONAL~III*ZZ*10~EB*B*IND*98***7*25****N*Y~MSG*OFFICE VISIT - PROFESSIONAL~III*ZZ*10~EB*A*IND*98***27**0***N*Y~MSG*OFFICE VISIT - PROFESSIONAL~III*ZZ*11~EB*B*IND*98***7*25****N*Y~MSG*OFFICE VISIT - PROFESSIONAL~III*ZZ*11~EB*A*IND*98***27**0***N*Y~MSG*OFFICE VISIT - PROFESSIONAL~III*ZZ*02~EB*B*IND*98***7*25****N*Y~MSG*OFFICE VISIT - PROFESSIONAL~III*ZZ*02~EB*A*IND*BZ***27**0***N*Y~MSG*PHYSICAL HISTORY - PROFESSIONAL~III*ZZ*10~EB*A*IND*BZ***27**0***N*Y~MSG*PHYSICAL HISTORY - PROFESSIONAL~III*ZZ*11~EB*A*IND*BZ***27**0***N*Y~MSG*PHYSICAL HISTORY - PROFESSIONAL~III*ZZ*02~EB*A*IND*AL***27**0***N*Y~MSG*ROUTINE VISION EXAM - PROFESSIONAL~III*ZZ*10~EB*B*IND*AL***7*25****N*Y~MSG*ROUTINE VISION EXAM - PROFESSIONAL~III*ZZ*10~EB*A*IND*AL***27**0***N*Y~MSG*ROUTINE VISION EXAM - PROFESSIONAL~III*ZZ*22~EB*A*IND*AL***27**0***N*Y~MSG*ROUTINE VISION EXAM - PROFESSIONAL~III*ZZ*11~EB*B*IND*AL***7*25****N*Y~MSG*ROUTINE VISION EXAM - PROFESSIONAL~III*ZZ*11~EB*A*IND*AL***27**0***N*Y~MSG*ROUTINE VISION EXAM - PROFESSIONAL~III*ZZ*02~EB*B*IND*AL***7*25****N*Y~MSG*ROUTINE VISION EXAM - PROFESSIONAL~III*ZZ*02~EB*C*IND*51***29*4000****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*22~EB*C*FAM*51***29*12000****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*22~EB*G*FAM*30***29*10000****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -~MSG*PROFESSIONAL~EB*G*IND*30***29*5000****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL;EMERGENCY ACCIDENT OFFICE VISIT - PROFESSIONAL;EMERGENCY MEDICAL CARE - PROFESSIONAL;EMERGENCY MEDICAL OFFICE VISIT - PROFESSIONAL;MUSCLE MANIPULATION - PROFESSIONAL;OFFICE VISIT - PROFESSIONAL;ROUTINE VISION EXAM -~MSG*PROFESSIONAL~EB*C*IND*51***29*4000****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*23~EB*C*FAM*51***29*12000****N*Y~MSG*EMERGENCY ACCIDENT CARE - PROFESSIONAL~III*ZZ*23~EB*C*IND*52***29*4000****N*Y~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*22~EB*C*FAM*52***29*12000****N*Y~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*22~EB*C*IND*52***29*4000****N*Y~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*23~EB*C*FAM*52***29*12000****N*Y~MSG*EMERGENCY MEDICAL CARE - PROFESSIONAL~III*ZZ*23~EB*C*IND*33***29*4000****N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*22~EB*C*FAM*33***29*12000****N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*22~EB*F*IND*33***29***DY*100*N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*22~EB*C*IND*33***29*4000****N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*11~EB*C*FAM*33***29*12000****N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*11~EB*F*IND*33***29***DY*100*N*Y~MSG*MUSCLE MANIPULATION - PROFESSIONAL~III*ZZ*11~EB*P***********W~MSG*UNLESS OTHERWISE REQUIRED BY LAW, THIS NOTICE IS NOT A GUARANTEE OF PAYMENT. BENEFITS ARE SUBJECT TO ALL CONTRACT LIMITS AND THE MEMBER'S STATUS ON THE DATE OF SERVICE. ACCUMULATED AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE AS ADDITIONAL CLAIMS ARE PROCESSED.~SE*226*0001~GE*1*1~IEA*1*355834077~",
+  "eligibilitySearchId": "019da226-d994-7f61-bb71-fb13de64349c",
+  "id": "ec_019da226-d993-7e60-9143-21472a26ec70"
+}

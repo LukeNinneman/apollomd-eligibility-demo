@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "11112222333344445555666677",
+    "outboundTraceId": "01KPH3050H2FP0RT0VE2PNV1JX"
+  },
+  "controlNumber": "970215186",
+  "reassociationKey": "970215186",
+  "tradingPartnerServiceId": "87726",
+  "provider": {
+    "providerName": "MEDICAL PROVIDER",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "UHCAAA79",
+    "firstName": "JOHN",
+    "lastName": "DOE",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "dateOfBirth": "19700101"
+  },
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "UNITEDHEALTHCARE",
+    "payorIdentification": "87726",
+    "aaaErrors": [
+      {
+        "field": "AAA",
+        "code": "79",
+        "description": "Invalid Participant Identification",
+        "followupAction": "Please Correct and Resubmit",
+        "location": "Loop 2100A",
+        "possibleResolutions": "There is a problem connecting with this payer. Contact Stedi support."
+      }
+    ]
+  },
+  "errors": [
+    {
+      "field": "AAA",
+      "code": "79",
+      "description": "Invalid Participant Identification",
+      "followupAction": "Please Correct and Resubmit",
+      "location": "Loop 2100A",
+      "possibleResolutions": "There is a problem connecting with this payer. Contact Stedi support."
+    }
+  ],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260418*2002*^*00501*970215186*0*T*`~GS*HB*STEDI*117151744*20260418*200233*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*11112222333344445555666677*20260325*0901~HL*1**20*1~NM1*PR*2*UNITEDHEALTHCARE*****PI*87726~AAA*N**79*C~HL*2*1*21*1~NM1*1P*2*MEDICAL PROVIDER*****XX*1999999984~HL*3*2*22*0~NM1*IL*1*DOE*JOHN****MI*UHCAAA79~DMG*D8*19700101~SE*11*0001~GE*1*1~IEA*1*970215186~",
+  "eligibilitySearchId": "019da230-1411-77e0-8ebf-9a8517312763",
+  "id": "ec_019da230-1410-75f0-a4d7-43af31ed0b46"
+}

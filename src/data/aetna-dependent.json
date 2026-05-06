@@ -1,0 +1,1547 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "01JDQV9FJ427P8GMTVBS2SKM88",
+    "outboundTraceId": "01KPH2DKYKB01KH2AWFD3CTZW3"
+  },
+  "controlNumber": "186955839",
+  "reassociationKey": "186955839",
+  "tradingPartnerServiceId": "60054",
+  "provider": {
+    "providerName": "Borer, Will and Kunze",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "AETNA9wcSu",
+    "firstName": "John",
+    "lastName": "Doe",
+    "middleName": "A",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "groupNumber": "916700514772464",
+    "planNumber": "1Kx0Jpcz9F"
+  },
+  "dependents": [
+    {
+      "firstName": "Jordan",
+      "lastName": "Doe",
+      "middleName": "A",
+      "gender": "M",
+      "entityType": "Person",
+      "dateOfBirth": "20010714",
+      "planNumber": "1Kx0Jpcz9F",
+      "relationToSubscriber": "Child",
+      "relationToSubscriberCode": "19",
+      "insuredIndicator": "N",
+      "address": {
+        "address1": "123 Sunnyvale Lane",
+        "address2": "Apt 456",
+        "city": "South Godfreyview",
+        "state": "NY",
+        "postalCode": "10144"
+      }
+    }
+  ],
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "AETNA INC",
+    "payorIdentification": "953402799"
+  },
+  "planInformation": {
+    "planNumber": "1Kx0Jpcz9F",
+    "groupNumber": "916700514772464"
+  },
+  "planDateInformation": {
+    "planBegin": "20240101",
+    "eligibilityBegin": "20191101",
+    "service": "20241126"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "Aetna Choice POS II",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "48",
+        "33",
+        "86",
+        "98",
+        "UC",
+        "50",
+        "1",
+        "47",
+        "MH",
+        "AL"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "L",
+      "name": "Primary Care Provider",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "PS",
+      "insuranceType": "Point of Service (POS)",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "W",
+      "name": "Other Source of Data",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Payer",
+        "entityType": "Non-Person Entity",
+        "entityName": "Aetna",
+        "address": {
+          "address1": "PO Box 981106",
+          "city": "El Paso",
+          "state": "TX",
+          "postalCode": "79998"
+        }
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Payer",
+          "entityType": "Non-Person Entity",
+          "entityName": "Aetna",
+          "address": {
+            "address1": "PO Box 981106",
+            "city": "El Paso",
+            "state": "TX",
+            "postalCode": "79998"
+          }
+        }
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "PS",
+      "insuranceType": "Point of Service (POS)",
+      "planCoverage": "Aetna Choice POS II",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "benefitAmount": "9450",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "9390.81",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "benefitAmount": "18900",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "18222.98",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "additionalInformation": [
+        {
+          "description": "This plan may require precert for certain services. To check if one is required please refer to the Code Search Tool on the Aetna website or submit a Precert transaction."
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "additionalInformation": [
+        {
+          "description": "We are unable to determine your participation status with this patient's network."
+        },
+        {
+          "description": "NEW YORK PREFERRED is Applicable"
+        },
+        {
+          "description": "SELF-FUNDED"
+        }
+      ]
+    },
+    {
+      "code": "H",
+      "name": "Unlimited",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48",
+        "33",
+        "86",
+        "98",
+        "UC",
+        "50",
+        "1",
+        "47",
+        "MH",
+        "AL"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient",
+        "Chiropractic",
+        "Emergency Services",
+        "Professional (Physician) Visit - Office",
+        "Urgent Care",
+        "Hospital - Outpatient",
+        "Medical Care",
+        "Hospital",
+        "Mental Health",
+        "Vision (Optometry)"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Chiropractor Visit or Evaluation"
+        },
+        {
+          "description": "Lab Performed by Chiropractor"
+        },
+        {
+          "description": "Xray by Chiropractor"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Emergency Room Physician"
+        },
+        {
+          "description": "Emergency use of Emergency Room"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "GYN Visit"
+        },
+        {
+          "description": "Specialist Visit or Evaluation"
+        },
+        {
+          "description": "Primary Care Visit or Evaluation"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Manipulation by Chiropractor"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Walk In Clinic Visit"
+        },
+        {
+          "description": "Telemedicine General Medicine Visit"
+        },
+        {
+          "description": "Telemedicine Specialist Visit"
+        },
+        {
+          "description": "Teladoc Virtual Primary Care General Medicine"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "UC",
+        "86"
+      ],
+      "serviceTypes": [
+        "Urgent Care",
+        "Emergency Services"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Urgent Care"
+        },
+        {
+          "description": "Non Urgent Services at an Urgent Care Facility"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "50"
+      ],
+      "serviceTypes": [
+        "Hospital - Outpatient"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Facility"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Medical Ancillary"
+        },
+        {
+          "description": "Semi Private Room and Board"
+        },
+        {
+          "description": "Intensive Care"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitAmount": "15",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Chiropractor Visit or Evaluation,COPAY INCLUDED IN OOP"
+        },
+        {
+          "description": "Lab Performed by Chiropractor,COPAY INCLUDED IN OOP"
+        },
+        {
+          "description": "Xray by Chiropractor,COPAY INCLUDED IN OOP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Emergency Room Physician"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Emergency use of Emergency Room,COPAY INCLUDED IN OOP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitAmount": "15",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "GYN Visit,COPAY INCLUDED IN OOP"
+        },
+        {
+          "description": "Specialist Visit or Evaluation,COPAY INCLUDED IN OOP"
+        },
+        {
+          "description": "Primary Care Visit or Evaluation,COPAY INCLUDED IN OOP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitAmount": "15",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Manipulation by Chiropractor,COPAY INCLUDED IN OOP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitAmount": "15",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Walk In Clinic Visit,COPAY INCLUDED IN OOP"
+        },
+        {
+          "description": "Telemedicine General Medicine Visit,COPAY INCLUDED IN OOP"
+        },
+        {
+          "description": "Telemedicine Specialist Visit,COPAY INCLUDED IN OOP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "UC",
+        "86"
+      ],
+      "serviceTypes": [
+        "Urgent Care",
+        "Emergency Services"
+      ],
+      "benefitAmount": "15",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Urgent Care,COPAY INCLUDED IN OOP"
+        },
+        {
+          "description": "Non Urgent Services at an Urgent Care Facility,COPAY INCLUDED IN OOP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Teladoc Virtual Primary Care General Medicine"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "50"
+      ],
+      "serviceTypes": [
+        "Hospital - Outpatient"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Facility"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Medical Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "benefitAmount": "50",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Semi Private Room and Board,PER CONFINEMENT,COPAY NOT INCLUDED IN OOP"
+        },
+        {
+          "description": "Intensive Care,PER CONFINEMENT,COPAY NOT INCLUDED IN OOP"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "240",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "All Other In-Network Providers"
+        },
+        {
+          "description": "Intensive Care,PER CONF DED"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "190",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "PER CONF DED"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitAmount": "100",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Emergency use of Emergency Room,Emergency Room Per Service Ded not waived"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "UC",
+        "86"
+      ],
+      "serviceTypes": [
+        "Urgent Care",
+        "Emergency Services"
+      ],
+      "benefitAmount": "15",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Urgent Care,Emergency Room Per Service Ded not waived"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Chiropractor Visit or Evaluation"
+        },
+        {
+          "description": "Lab Performed by Chiropractor"
+        },
+        {
+          "description": "Xray by Chiropractor"
+        },
+        {
+          "description": "Manipulation by Chiropractor"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Emergency Room Physician"
+        },
+        {
+          "description": "Emergency use of Emergency Room"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "GYN Visit"
+        },
+        {
+          "description": "Specialist Visit or Evaluation"
+        },
+        {
+          "description": "Primary Care Visit or Evaluation"
+        },
+        {
+          "description": "Telemedicine General Medicine Visit"
+        },
+        {
+          "description": "Telemedicine Specialist Visit"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "UC",
+        "86"
+      ],
+      "serviceTypes": [
+        "Urgent Care",
+        "Emergency Services"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Urgent Care"
+        },
+        {
+          "description": "Non Urgent Services at an Urgent Care Facility"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48",
+        "50"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient",
+        "Hospital - Outpatient"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Medical Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Semi Private Room and Board"
+        },
+        {
+          "description": "Intensive Care"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Chiropractor Visit or Evaluation"
+        },
+        {
+          "description": "Lab Performed by Chiropractor"
+        },
+        {
+          "description": "Xray by Chiropractor"
+        },
+        {
+          "description": "Manipulation by Chiropractor"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Emergency Room Physician"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "GYN Visit"
+        },
+        {
+          "description": "Specialist Visit or Evaluation"
+        },
+        {
+          "description": "Primary Care Visit or Evaluation"
+        },
+        {
+          "description": "Telemedicine General Medicine Visit"
+        },
+        {
+          "description": "Telemedicine Specialist Visit"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "UC",
+        "86"
+      ],
+      "serviceTypes": [
+        "Urgent Care",
+        "Emergency Services"
+      ],
+      "benefitAmount": "15",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Non Urgent Services at an Urgent Care Facility"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48",
+        "50"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient",
+        "Hospital - Outpatient"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Medical Ancillary"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Semi Private Room and Board"
+        },
+        {
+          "description": "Intensive Care"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Emergency use of Emergency Room/Plan Ded Waived"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "UC",
+        "86"
+      ],
+      "serviceTypes": [
+        "Urgent Care",
+        "Emergency Services"
+      ],
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Urgent Care/Plan Ded Waived"
+        },
+        {
+          "description": "Non Urgent Services at an Urgent Care Facility/Plan Ded Waived"
+        }
+      ]
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "additionalInformation": [
+        {
+          "description": "Non Emergency use of Emergency Room/EXCLUSION"
+        }
+      ]
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Walk In Clinic Visit/EXCLUSION"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260418*1952*^*00501*186955839*0*T*`~GS*HB*STEDI*117151744*20260418*195226*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*01JDQV9FJ427P8GMTVBS2SKM88*20260325*0901~HL*1**20*1~NM1*PR*2*AETNA INC*****PI*953402799~HL*2*1*21*1~NM1*1P*2*Borer, Will and Kunze*****XX*1999999984~HL*3*2*22*1~NM1*IL*1*Doe*John*A***MI*AETNA9wcSu~REF*6P*916700514772464~REF*18*1Kx0Jpcz9F~DTP*346*D8*20240101~DTP*356*D8*20191101~DTP*472*D8*20241126~HL*4*3*23*0~NM1*03*1*Doe*Jordan*A~REF*18*1Kx0Jpcz9F~N3*123 Sunnyvale Lane*Apt 456~N4*South Godfreyview*NY*10144~DMG*D8*20010714*M~INS*N*19~EB*L*FAM*30*PS********W~EB*W***********W~LS*2120~NM1*PR*2*Aetna~N3*PO Box 981106~N4*El Paso*TX*79998~LE*2120~EB*1*FAM*30*PS*Aetna Choice POS II*******W~EB*C*FAM*30***23*0*****Y~EB*C*FAM*30***29*0*****Y~EB*C*IND*30***23*0*****Y~EB*C*IND*30***29*0*****Y~EB*G*IND*30****9450*****Y~MSG*All Other In-Network Providers~EB*G*IND*30***29*9390.81*****Y~EB*G*FAM*30****18900*****Y~MSG*All Other In-Network Providers~EB*G*FAM*30***29*18222.98*****Y~EB*C*IND*30***23*100*****N~EB*C*IND*30***29*100*****N~EB*G*FAM*30***23*0*****N~EB*G*FAM*30***29*0*****N~EB*G*IND*30***23*0*****N~EB*G*IND*30***29*0*****N~EB*F*FAM*30*********W~MSG*This plan may require precert for certain services. To check if one is required please refer to the Code Search Tool on the Aetna website or submit a Precert transaction.~EB*F*FAM*30*********W~MSG*We are unable to determine your participation status with this patient's network.~MSG*NEW YORK PREFERRED is Applicable~MSG*SELF-FUNDED~EB*H*FAM*30*********W~EB*1*FAM*48^33^86^98^UC^50^1^47^MH^AL*********W~EB*A*FAM*33*****0****Y~MSG*All Other In-Network Providers~MSG*Chiropractor Visit or Evaluation~MSG*Lab Performed by Chiropractor~MSG*Xray by Chiropractor~III*ZZ*11~EB*A*FAM*86*****0****Y~MSG*All Other In-Network Providers~MSG*Emergency Room Physician~MSG*Emergency use of Emergency Room~EB*A*FAM*98*****0****Y~MSG*All Other In-Network Providers~MSG*GYN Visit~MSG*Specialist Visit or Evaluation~MSG*Primary Care Visit or Evaluation~III*ZZ*11~EB*A*FAM*33*****0****Y~MSG*All Other In-Network Providers~MSG*Manipulation by Chiropractor~EB*A*FAM*98*****0****Y~MSG*All Other In-Network Providers~MSG*Walk In Clinic Visit~MSG*Telemedicine General Medicine Visit~MSG*Telemedicine Specialist Visit~MSG*Teladoc Virtual Primary Care General Medicine~EB*A*FAM*UC^86*****0****Y~MSG*All Other In-Network Providers~MSG*Urgent Care~MSG*Non Urgent Services at an Urgent Care Facility~EB*A*FAM*50*****0****Y~MSG*All Other In-Network Providers~MSG*Facility~III*ZZ*22~EB*A*FAM*48*****0****Y~MSG*All Other In-Network Providers~MSG*Medical Ancillary~MSG*Semi Private Room and Board~MSG*Intensive Care~EB*B*FAM*33****15*****Y~MSG*All Other In-Network Providers~MSG*Chiropractor Visit or Evaluation,COPAY INCLUDED IN OOP~MSG*Lab Performed by Chiropractor,COPAY INCLUDED IN OOP~MSG*Xray by Chiropractor,COPAY INCLUDED IN OOP~III*ZZ*11~EB*B*FAM*86****0*****Y~MSG*All Other In-Network Providers~MSG*Emergency Room Physician~EB*B*FAM*86****100*****Y~MSG*All Other In-Network Providers~MSG*Emergency use of Emergency Room,COPAY INCLUDED IN OOP~EB*B*FAM*98****15*****Y~MSG*All Other In-Network Providers~MSG*GYN Visit,COPAY INCLUDED IN OOP~MSG*Specialist Visit or Evaluation,COPAY INCLUDED IN OOP~MSG*Primary Care Visit or Evaluation,COPAY INCLUDED IN OOP~III*ZZ*11~EB*B*FAM*33****15*****Y~MSG*All Other In-Network Providers~MSG*Manipulation by Chiropractor,COPAY INCLUDED IN OOP~EB*B*FAM*98****15*****Y~MSG*All Other In-Network Providers~MSG*Walk In Clinic Visit,COPAY INCLUDED IN OOP~MSG*Telemedicine General Medicine Visit,COPAY INCLUDED IN OOP~MSG*Telemedicine Specialist Visit,COPAY INCLUDED IN OOP~EB*B*FAM*UC^86****15*****Y~MSG*All Other In-Network Providers~MSG*Urgent Care,COPAY INCLUDED IN OOP~MSG*Non Urgent Services at an Urgent Care Facility,COPAY INCLUDED IN OOP~EB*B*FAM*98****0*****Y~MSG*All Other In-Network Providers~MSG*Teladoc Virtual Primary Care General Medicine~EB*B*FAM*50****0*****Y~MSG*All Other In-Network Providers~MSG*Facility~III*ZZ*22~EB*B*FAM*48****0*****Y~MSG*All Other In-Network Providers~MSG*Medical Ancillary~EB*B*FAM*48****50*****Y~MSG*All Other In-Network Providers~MSG*Semi Private Room and Board,PER CONFINEMENT,COPAY NOT INCLUDED IN OOP~MSG*Intensive Care,PER CONFINEMENT,COPAY NOT INCLUDED IN OOP~EB*F*FAM*48***23*240*****Y~MSG*All Other In-Network Providers~MSG*Intensive Care,PER CONF DED~EB*F*FAM*48***29*190*****Y~MSG*PER CONF DED~EB*C*FAM*86****100*****N~MSG*Emergency use of Emergency Room,Emergency Room Per Service Ded not waived~EB*C*FAM*UC^86****15*****N~MSG*Urgent Care,Emergency Room Per Service Ded not waived~EB*A*FAM*33*****0****N~MSG*Chiropractor Visit or Evaluation~MSG*Lab Performed by Chiropractor~MSG*Xray by Chiropractor~MSG*Manipulation by Chiropractor~EB*A*FAM*86*****0****N~MSG*Emergency Room Physician~MSG*Emergency use of Emergency Room~EB*A*FAM*98*****0****N~MSG*GYN Visit~MSG*Specialist Visit or Evaluation~MSG*Primary Care Visit or Evaluation~MSG*Telemedicine General Medicine Visit~MSG*Telemedicine Specialist Visit~EB*A*FAM*UC^86*****0****N~MSG*Urgent Care~MSG*Non Urgent Services at an Urgent Care Facility~EB*A*FAM*48^50*****0****N~MSG*Medical Ancillary~EB*A*FAM*48*****0****N~MSG*Semi Private Room and Board~MSG*Intensive Care~EB*B*FAM*33****0*****N~MSG*Chiropractor Visit or Evaluation~MSG*Lab Performed by Chiropractor~MSG*Xray by Chiropractor~MSG*Manipulation by Chiropractor~EB*B*FAM*86****0*****N~MSG*Emergency Room Physician~EB*B*FAM*98****0*****N~MSG*GYN Visit~MSG*Specialist Visit or Evaluation~MSG*Primary Care Visit or Evaluation~MSG*Telemedicine General Medicine Visit~MSG*Telemedicine Specialist Visit~EB*B*FAM*UC^86****15*****N~MSG*Non Urgent Services at an Urgent Care Facility~EB*B*FAM*48^50****0*****N~MSG*Medical Ancillary~EB*B*FAM*48****0*****N~MSG*Semi Private Room and Board~MSG*Intensive Care~EB*F*FAM*86*********N~MSG*Emergency use of Emergency Room/Plan Ded Waived~EB*F*FAM*UC^86*********N~MSG*Urgent Care/Plan Ded Waived~MSG*Non Urgent Services at an Urgent Care Facility/Plan Ded Waived~EB*I*FAM*86*********W~MSG*Non Emergency use of Emergency Room/EXCLUSION~EB*I*FAM*98*********N~MSG*Walk In Clinic Visit/EXCLUSION~SE*195*0001~GE*1*1~IEA*1*186955839~",
+  "eligibilitySearchId": "019da226-cfd2-7e00-867d-ada61916dfb4",
+  "id": "ec_019da226-cfd2-7e00-867d-ad9bd4e0a8d6"
+}

@@ -1,0 +1,1632 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "11112222333344445555666677",
+    "outboundTraceId": "01KPH2DQSTSHR5FJQFSD0KJ4RE"
+  },
+  "controlNumber": "201688916",
+  "reassociationKey": "201688916",
+  "tradingPartnerServiceId": "OSCAR",
+  "provider": {
+    "providerName": "NEW YORK MEDICAL PROVIDER",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "OSCAR123456",
+    "firstName": "JOHN",
+    "lastName": "DOE",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "planNumber": "AAABBBCC",
+    "planDescription": "OSCARGOLD",
+    "address": {
+      "address1": "101 MAIN ST",
+      "city": "TALLAHASSEE",
+      "state": "FL",
+      "postalCode": "32301"
+    }
+  },
+  "dependents": [
+    {
+      "firstName": "JANE",
+      "lastName": "DOE",
+      "gender": "F",
+      "entityType": "Person",
+      "dateOfBirth": "20010101",
+      "planNumber": "AAABBBCC",
+      "planNetworkIdNumber": "OSCAR",
+      "planDescription": "OSCARGOLD",
+      "relationToSubscriber": "Child",
+      "relationToSubscriberCode": "19",
+      "insuredIndicator": "N",
+      "address": {
+        "address1": "101 MAIN ST",
+        "city": "TALLAHASSEE",
+        "state": "FL",
+        "postalCode": "32301"
+      }
+    }
+  ],
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "OSCAR",
+    "payorIdentification": "101355"
+  },
+  "planInformation": {
+    "planNumber": "AAABBBCC",
+    "planDescription": "OSCARGOLD",
+    "planNetworkIdNumber": "OSCAR"
+  },
+  "planDateInformation": {
+    "plan": "20240101-20250101",
+    "benefit": "20240101-20241231"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "OSCARGOLD",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "GOLDLITE",
+      "serviceTypeCodes": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "6",
+        "33",
+        "48",
+        "50",
+        "62",
+        "73",
+        "78",
+        "86",
+        "88",
+        "98",
+        "AD",
+        "AE",
+        "AF",
+        "AL",
+        "MH",
+        "UC"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "OSCARGOLD",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "6",
+        "33",
+        "48",
+        "50",
+        "62",
+        "73",
+        "78",
+        "86",
+        "88",
+        "98",
+        "AD",
+        "AE",
+        "AF",
+        "AL",
+        "MH",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Medical Care",
+        "Surgical",
+        "Diagnostic X-Ray",
+        "Diagnostic Lab",
+        "Radiation Therapy",
+        "Chiropractic",
+        "Hospital - Inpatient",
+        "Hospital - Outpatient",
+        "MRI/CAT Scan",
+        "Diagnostic Medical",
+        "Chemotherapy",
+        "Emergency Services",
+        "Pharmacy",
+        "Professional (Physician) Visit - Office",
+        "Occupational Therapy",
+        "Physical Medicine",
+        "Speech Therapy",
+        "Vision (Optometry)",
+        "Mental Health",
+        "Urgent Care"
+      ],
+      "planCoverage": "GOLDLITE",
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "AF"
+      ],
+      "serviceTypes": [
+        "Speech Therapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "SPEECH THERAPY OFFICE,SPEECH THERAPY OUTPATIENT"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "INDEPENDENT LAB"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "78"
+      ],
+      "serviceTypes": [
+        "Chemotherapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0.5",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "CHEMOTHERAPY OUTPATIENT ALL"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "GENERAL INPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "CHIROPRACTIC"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "AE"
+      ],
+      "serviceTypes": [
+        "Physical Medicine"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "PHYSICAL THERAPY OFFICE,PHYSICAL THERAPY OUTPATIENT"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "50"
+      ],
+      "serviceTypes": [
+        "Hospital - Outpatient"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "OTHER OUTPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "MH"
+      ],
+      "serviceTypes": [
+        "Mental Health"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "MENTAL HEALTH OFFICE PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LAB GENERAL OUTPATIENT PHYSICIAN,INDEPENDENT LAB,LAB OUTPATIENT FACILITY,LAB OUTPATIENT PHYSICIAN,LAB OFFICE PCP,LAB OUTPATIENT PHYSICIAN PREFERRED,LAB OFFICE INDEPENDENT OUTPATIENT FACILITY PREFERRED,LAB INPATIENT PHYSICIAN,LAB OFFICE SPECIALIST"
+        },
+        {
+          "description": "LAB GENERAL OFF INDEPENDENT OUTPATIENT FACILITY,ALLERGY LAB OFFICE AND OUTPATIENT"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "73"
+      ],
+      "serviceTypes": [
+        "Diagnostic Medical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "DIAGNOSTIC OUTPATIENT PHYSICIAN,DIAGNOSTIC OUTPATIENT FACILITY,DIAGNOSTIC OFFICE SPECIALIST,DIAGNOSTIC INPATIENT PHYSICIAN,DIAGNOSTIC OFFICE PCP"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "AD"
+      ],
+      "serviceTypes": [
+        "Occupational Therapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "OCCUPATIONAL THERAPY OFFICE,OCCUPATIONAL THERAPY SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "78"
+      ],
+      "serviceTypes": [
+        "Chemotherapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "CHEMOTHERAPY OFFICE PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "URGENT CARE OUTPATIENT FACILITY,URGENT CARE"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "VISION EXAM"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "2"
+      ],
+      "serviceTypes": [
+        "Surgical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "SURGICAL OUTPATIENT FACILITY,SURGICAL INPATIENT PHYSICIAN,SURGICAL OFFICE PCP,SURGICAL OUTPATIENT PHYSICIAN,SURGICAL OFFICE SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "4"
+      ],
+      "serviceTypes": [
+        "Diagnostic X-Ray"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LOW RADIOLOGY OFFICE SPECIALIST,LOW RADIOLOGY INPATIENT PHYSICIAN,LOW RADIOLOGY OFFICE PCP,LOW RADIOLOGY OUTPATIENT FACILITY,LOW RADIOLOGY OUTPATIENT PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "6",
+        "62"
+      ],
+      "serviceTypes": [
+        "Radiation Therapy",
+        "MRI/CAT Scan"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "HIGH RADIOLOGY OUTPATIENT PHYSICIAN,HIGH RADIOLOGY INPATIENT PHYSICIAN,HIGH RADIOLOGY OUTPATIENT FACILITY,HIGH RADIOLOGY OFFICE ALL"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "VISIT OFFICE PCP,TELEHEALTH PRIMARY CARE,TELADOC,VISIT OFFICE SPECIALIST,TELEHEALTH SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "VISIT OFFICE PCP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "TELADOC"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "2"
+      ],
+      "serviceTypes": [
+        "Surgical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "SURGICAL OFFICE SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "AL"
+      ],
+      "serviceTypes": [
+        "Vision (Optometry)"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "VISION EXAM"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "INDEPENDENT LAB"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "10",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LAB OFFICE INDEPENDENT OUTPATIENT FACILITY PREFERRED"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "TELEHEALTH SPECIALIST,VISIT OFFICE SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "URGENT CARE,URGENT CARE OUTPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "MH"
+      ],
+      "serviceTypes": [
+        "Mental Health"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "MENTAL HEALTH OFFICE PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "2"
+      ],
+      "serviceTypes": [
+        "Surgical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "50",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "SURGICAL OUTPATIENT PHYSICIAN,SURGICAL INPATIENT PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "2"
+      ],
+      "serviceTypes": [
+        "Surgical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "200",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "SURGICAL OUTPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LAB OUTPATIENT PHYSICIAN PREFERRED,LAB GENERAL OUTPATIENT PHYSICIAN,LAB OUTPATIENT PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "EMERGENCY PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "73"
+      ],
+      "serviceTypes": [
+        "Diagnostic Medical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "20",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "DIAGNOSTIC INPATIENT PHYSICIAN,DIAGNOSTIC OUTPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "6",
+        "62"
+      ],
+      "serviceTypes": [
+        "Radiation Therapy",
+        "MRI/CAT Scan"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "HIGH RADIOLOGY OFFICE ALL"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "78"
+      ],
+      "serviceTypes": [
+        "Chemotherapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "CHEMOTHERAPY OUTPATIENT ALL"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "4"
+      ],
+      "serviceTypes": [
+        "Diagnostic X-Ray"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LOW RADIOLOGY INPATIENT PHYSICIAN,LOW RADIOLOGY OUTPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "AD"
+      ],
+      "serviceTypes": [
+        "Occupational Therapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "OCCUPATIONAL THERAPY SPECIALIST,OCCUPATIONAL THERAPY OFFICE"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "6",
+        "62"
+      ],
+      "serviceTypes": [
+        "Radiation Therapy",
+        "MRI/CAT Scan"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "HIGH RADIOLOGY OUTPATIENT PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "5",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "VISIT OFFICE PCP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "73"
+      ],
+      "serviceTypes": [
+        "Diagnostic Medical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "DIAGNOSTIC OFFICE SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "CHIROPRACTIC"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "20",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LAB GENERAL OFF INDEPENDENT OUTPATIENT FACILITY,ALLERGY LAB OFFICE AND OUTPATIENT,INDEPENDENT LAB,LAB INPATIENT PHYSICIAN,LAB OUTPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "4"
+      ],
+      "serviceTypes": [
+        "Diagnostic X-Ray"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LOW RADIOLOGY OUTPATIENT PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LAB OFFICE SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "6",
+        "62"
+      ],
+      "serviceTypes": [
+        "Radiation Therapy",
+        "MRI/CAT Scan"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "50",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "HIGH RADIOLOGY OUTPATIENT FACILITY,HIGH RADIOLOGY INPATIENT PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "5",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "VISIT OFFICE PCP,TELEHEALTH PRIMARY CARE"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "AF"
+      ],
+      "serviceTypes": [
+        "Speech Therapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "SPEECH THERAPY OUTPATIENT,SPEECH THERAPY OFFICE"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "48"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "250",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "GENERAL INPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "4"
+      ],
+      "serviceTypes": [
+        "Diagnostic X-Ray"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "5",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LOW RADIOLOGY OFFICE PCP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "5"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "5",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LAB OFFICE PCP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "73"
+      ],
+      "serviceTypes": [
+        "Diagnostic Medical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "5",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "DIAGNOSTIC OFFICE PCP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "78"
+      ],
+      "serviceTypes": [
+        "Chemotherapy"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "200",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "CHEMOTHERAPY OFFICE PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "4"
+      ],
+      "serviceTypes": [
+        "Diagnostic X-Ray"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "LOW RADIOLOGY OFFICE SPECIALIST"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "2"
+      ],
+      "serviceTypes": [
+        "Surgical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "5",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "SURGICAL OFFICE PCP"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "73"
+      ],
+      "serviceTypes": [
+        "Diagnostic Medical"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "DIAGNOSTIC OUTPATIENT PHYSICIAN"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "50"
+      ],
+      "serviceTypes": [
+        "Hospital - Outpatient"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "200",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "OTHER OUTPATIENT FACILITY"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "serviceTypeCodes": [
+        "AE"
+      ],
+      "serviceTypes": [
+        "Physical Medicine"
+      ],
+      "planCoverage": "GOLDLITE",
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      },
+      "additionalInformation": [
+        {
+          "description": "PHYSICAL THERAPY OUTPATIENT,PHYSICAL THERAPY OFFICE"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "OSCARGOLD",
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20250101"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "OSCARGOLD",
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20250101"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "GOLDLITE",
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "GOLDLITE",
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      }
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "OSCARGOLD",
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "20006",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20250101"
+      }
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "OSCARGOLD",
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "5000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20250101"
+      }
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "GOLDLITE",
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "5250",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      }
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "GOLDLITE",
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "2500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      }
+    },
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "serviceTypeCodes": [
+        "35"
+      ],
+      "serviceTypes": [
+        "Dental Care"
+      ],
+      "planCoverage": "GOLDLITE",
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "benefit": "20240101-20241231"
+      }
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260418*1952*^*00501*201688916*0*T*`~GS*HB*STEDI*117151744*20260418*195229*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*11112222333344445555666677*20260325*0901~HL*1**20*1~NM1*PR*2*OSCAR*****PI*101355~HL*2*1*21*1~NM1*1P*2*NEW YORK MEDICAL PROVIDER*****XX*1999999984~HL*3*2*22*1~NM1*IL*1*DOE*JOHN****MI*OSCAR123456~REF*18*AAABBBCC*OSCARGOLD~N3*101 MAIN ST~N4*TALLAHASSEE*FL*32301~DTP*291*RD8*20240101-20250101~HL*4*3*23*0~NM1*03*1*DOE*JANE~REF*18*AAABBBCC*OSCARGOLD~REF*N6*OSCAR~N3*101 MAIN ST~N4*TALLAHASSEE*FL*32301~DMG*D8*20010101*F~INS*N*19~EB*1**30**OSCARGOLD*******W~EB*1**1^2^4^5^6^33^48^50^62^73^78^86^88^98^AD^AE^AF^AL^MH^UC**GOLDLITE*23******Y~DTP*292*RD8*20240101-20241231~EB*A**AF**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*SPEECH THERAPY OFFICE,SPEECH THERAPY OUTPATIENT~EB*A**5**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*INDEPENDENT LAB~EB*A**78**GOLDLITE***.5****Y~DTP*292*RD8*20240101-20241231~MSG*CHEMOTHERAPY OUTPATIENT ALL~EB*A**48**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*GENERAL INPATIENT FACILITY~EB*A**33**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*CHIROPRACTIC~EB*A**AE**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*PHYSICAL THERAPY OFFICE,PHYSICAL THERAPY OUTPATIENT~EB*A**50**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*OTHER OUTPATIENT FACILITY~EB*A**86**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*EMERGENCY PHYSICIAN~EB*A**MH**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*MENTAL HEALTH OFFICE PHYSICIAN~EB*A**5**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*LAB GENERAL OUTPATIENT PHYSICIAN,INDEPENDENT LAB,LAB OUTPATIENT FACILITY,LAB OUTPATIENT PHYSICIAN,LAB OFFICE PCP,LAB OUTPATIENT PHYSICIAN PREFERRED,LAB OFFICE INDEPENDENT OUTPATIENT FACILITY PREFERRED,LAB INPATIENT PHYSICIAN,LAB OFFICE SPECIALIST~MSG*LAB GENERAL OFF INDEPENDENT OUTPATIENT FACILITY,ALLERGY LAB OFFICE AND OUTPATIENT~EB*A**73**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*DIAGNOSTIC OUTPATIENT PHYSICIAN,DIAGNOSTIC OUTPATIENT FACILITY,DIAGNOSTIC OFFICE SPECIALIST,DIAGNOSTIC INPATIENT PHYSICIAN,DIAGNOSTIC OFFICE PCP~EB*A**AD**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*OCCUPATIONAL THERAPY OFFICE,OCCUPATIONAL THERAPY SPECIALIST~EB*A**78**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*CHEMOTHERAPY OFFICE PHYSICIAN~EB*A**UC**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*URGENT CARE OUTPATIENT FACILITY,URGENT CARE~EB*A**AL**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*VISION EXAM~EB*A**2**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*SURGICAL OUTPATIENT FACILITY,SURGICAL INPATIENT PHYSICIAN,SURGICAL OFFICE PCP,SURGICAL OUTPATIENT PHYSICIAN,SURGICAL OFFICE SPECIALIST~EB*A**4**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*LOW RADIOLOGY OFFICE SPECIALIST,LOW RADIOLOGY INPATIENT PHYSICIAN,LOW RADIOLOGY OFFICE PCP,LOW RADIOLOGY OUTPATIENT FACILITY,LOW RADIOLOGY OUTPATIENT PHYSICIAN~EB*A**6^62**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*HIGH RADIOLOGY OUTPATIENT PHYSICIAN,HIGH RADIOLOGY INPATIENT PHYSICIAN,HIGH RADIOLOGY OUTPATIENT FACILITY,HIGH RADIOLOGY OFFICE ALL~EB*A**98**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*VISIT OFFICE PCP,TELEHEALTH PRIMARY CARE,TELADOC,VISIT OFFICE SPECIALIST,TELEHEALTH SPECIALIST~EB*A**98**GOLDLITE***0****Y~DTP*292*RD8*20240101-20241231~MSG*VISIT OFFICE PCP~EB*B**98**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*TELADOC~EB*B**2**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*SURGICAL OFFICE SPECIALIST~EB*B**AL**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*VISION EXAM~EB*B**5**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*INDEPENDENT LAB~EB*B**5**GOLDLITE**10*****Y~DTP*292*RD8*20240101-20241231~MSG*LAB OFFICE INDEPENDENT OUTPATIENT FACILITY PREFERRED~EB*B**98**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*TELEHEALTH SPECIALIST,VISIT OFFICE SPECIALIST~EB*B**UC**GOLDLITE**30*****Y~DTP*292*RD8*20240101-20241231~MSG*URGENT CARE,URGENT CARE OUTPATIENT FACILITY~EB*B**MH**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*MENTAL HEALTH OFFICE PHYSICIAN~EB*B**2**GOLDLITE**50*****Y~DTP*292*RD8*20240101-20241231~MSG*SURGICAL OUTPATIENT PHYSICIAN,SURGICAL INPATIENT PHYSICIAN~EB*B**2**GOLDLITE**200*****Y~DTP*292*RD8*20240101-20241231~MSG*SURGICAL OUTPATIENT FACILITY~EB*B**5**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*LAB OUTPATIENT PHYSICIAN PREFERRED,LAB GENERAL OUTPATIENT PHYSICIAN,LAB OUTPATIENT PHYSICIAN~EB*B**86**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*EMERGENCY PHYSICIAN~EB*B**73**GOLDLITE**20*****Y~DTP*292*RD8*20240101-20241231~MSG*DIAGNOSTIC INPATIENT PHYSICIAN,DIAGNOSTIC OUTPATIENT FACILITY~EB*B**6^62**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*HIGH RADIOLOGY OFFICE ALL~EB*B**78**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*CHEMOTHERAPY OUTPATIENT ALL~EB*B**4**GOLDLITE**30*****Y~DTP*292*RD8*20240101-20241231~MSG*LOW RADIOLOGY INPATIENT PHYSICIAN,LOW RADIOLOGY OUTPATIENT FACILITY~EB*B**AD**GOLDLITE**30*****Y~DTP*292*RD8*20240101-20241231~MSG*OCCUPATIONAL THERAPY SPECIALIST,OCCUPATIONAL THERAPY OFFICE~EB*B**6^62**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*HIGH RADIOLOGY OUTPATIENT PHYSICIAN~EB*B**98**GOLDLITE**5*****Y~DTP*292*RD8*20240101-20241231~MSG*VISIT OFFICE PCP~EB*B**73**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*DIAGNOSTIC OFFICE SPECIALIST~EB*B**33**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*CHIROPRACTIC~EB*B**5**GOLDLITE**20*****Y~DTP*292*RD8*20240101-20241231~MSG*LAB GENERAL OFF INDEPENDENT OUTPATIENT FACILITY,ALLERGY LAB OFFICE AND OUTPATIENT,INDEPENDENT LAB,LAB INPATIENT PHYSICIAN,LAB OUTPATIENT FACILITY~EB*B**4**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*LOW RADIOLOGY OUTPATIENT PHYSICIAN~EB*B**5**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*LAB OFFICE SPECIALIST~EB*B**6^62**GOLDLITE**50*****Y~DTP*292*RD8*20240101-20241231~MSG*HIGH RADIOLOGY OUTPATIENT FACILITY,HIGH RADIOLOGY INPATIENT PHYSICIAN~EB*B**98**GOLDLITE**5*****Y~DTP*292*RD8*20240101-20241231~MSG*VISIT OFFICE PCP,TELEHEALTH PRIMARY CARE~EB*B**AF**GOLDLITE**30*****Y~DTP*292*RD8*20240101-20241231~MSG*SPEECH THERAPY OUTPATIENT,SPEECH THERAPY OFFICE~EB*B**48**GOLDLITE**250*****Y~DTP*292*RD8*20240101-20241231~MSG*GENERAL INPATIENT FACILITY~EB*B**4**GOLDLITE**5*****Y~DTP*292*RD8*20240101-20241231~MSG*LOW RADIOLOGY OFFICE PCP~EB*B**5**GOLDLITE**5*****Y~DTP*292*RD8*20240101-20241231~MSG*LAB OFFICE PCP~EB*B**73**GOLDLITE**5*****Y~DTP*292*RD8*20240101-20241231~MSG*DIAGNOSTIC OFFICE PCP~EB*B**78**GOLDLITE**200*****Y~DTP*292*RD8*20240101-20241231~MSG*CHEMOTHERAPY OFFICE PHYSICIAN~EB*B**4**GOLDLITE**25*****Y~DTP*292*RD8*20240101-20241231~MSG*LOW RADIOLOGY OFFICE SPECIALIST~EB*B**2**GOLDLITE**5*****Y~DTP*292*RD8*20240101-20241231~MSG*SURGICAL OFFICE PCP~EB*B**73**GOLDLITE**0*****Y~DTP*292*RD8*20240101-20241231~MSG*DIAGNOSTIC OUTPATIENT PHYSICIAN~EB*B**50**GOLDLITE**200*****Y~DTP*292*RD8*20240101-20241231~MSG*OTHER OUTPATIENT FACILITY~EB*B**AE**GOLDLITE**30*****Y~DTP*292*RD8*20240101-20241231~MSG*PHYSICAL THERAPY OUTPATIENT,PHYSICAL THERAPY OFFICE~EB*C*FAM*30**OSCARGOLD*29*0*****Y~DTP*292*RD8*20240101-20250101~EB*C*IND*30**OSCARGOLD*29*0*****Y~DTP*292*RD8*20240101-20250101~EB*C*FAM*30**GOLDLITE*23*0*****Y~DTP*292*RD8*20240101-20241231~EB*C*IND*30**GOLDLITE*23*0*****Y~DTP*292*RD8*20240101-20241231~EB*G*IND*30**OSCARGOLD*29*20006*****Y~DTP*292*RD8*20240101-20250101~EB*G*FAM*30**OSCARGOLD*29*5000*****Y~DTP*292*RD8*20240101-20250101~EB*G*FAM*30**GOLDLITE*23*5250*****Y~DTP*292*RD8*20240101-20241231~EB*G*IND*30**GOLDLITE*23*2500*****Y~DTP*292*RD8*20240101-20241231~EB*I**35**GOLDLITE*23******Y~DTP*292*RD8*20240101-20241231~SE*214*0001~GE*1*1~IEA*1*201688916~",
+  "eligibilitySearchId": "019da226-df3a-7951-b7e2-a0b3d0966a2f",
+  "id": "ec_019da226-df39-7682-b06d-533104ea188f"
+}
